@@ -1,13 +1,11 @@
 # Hamlib Frequently Asked Questions
 Here are some of the most common questions compiled from the hamlib mailing list and the hamlib documentation. 
 
-[TOC]
-
 ## What is Hamlib?
 
 Hamlib is fundamentally a C language linkable subroutine library, developed primarily using GNU tools on Linux systems. The library aims to provide a "rig-independent" application programming interface (API) that allows programmers to write applications that control transceivers, rotators, and other devices used in Amateur Radio and similar services. (These devices, except for rotators, are called "rigs".)
 
-Hamlib provides bindings for languages other than C, such as C++, Python, Perl, and TCL. (However, these are not all well supported.) There is an application program, rigctl, which may be used to control a rig from the command level or in a script. A network daemon version rigctld is also in development. 
+Hamlib provides bindings for languages other than C, such as C++, Python, Perl, and TCL. (some limitations may exist) There is an application program, rigctl, which may be used to control a rig from the command line or fron a script. A network daemon version rigctld is also in development and in use by various applications. 
 
 ## Who is the target user of Hamlib?
 
