@@ -27,16 +27,16 @@ Some screenshots will help explain the syntax.
 
 Fldigi: 
 
-[[img src=Fldigi-hamlib-prefs.png]]
+![](https://hamlib.github.io/screen_shots/Fldigi-hamlib-prefs.png)
 
 CQRlog:
 
 
-[[img src=Cqrlog-txrx-prefs.png]]
+![](https://hamlib.github.io/screen_shots/Cqrlog-txrx-prefs.png)
 
 Later versions of CQRlog use rigctld for all Hamlib operations.  Note that the path to the rigctld binary is explicitly set.  This allows showing a locally installed version instead of one installed by the system's package manager.  Two radio configurations are available as in older versions.
 
-[[img src=Cqrlog-txrx-window.png]]
+![](https://hamlib.github.io/screen_shots/Cqrlog-txrx-window.png)
 
 CQRlog's TRX Control window showing both available radio selections.
 
