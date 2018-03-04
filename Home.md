@@ -13,13 +13,11 @@ The following pages are part of the Hamlib Wiki:
 [Network Device Control](https://github.com/Hamlib/Hamlib/wiki/Network-Device-Control) Control via TCP sockets.  
 [Credits](https://github.com/Hamlib/Hamlib/wiki/Credits)  Contributors of special note.  
 
-[TOC]
-
 ## Introduction ##
 
 The Ham Radio Control Libraries, Hamlib for short, is a development effort to provide a consistent interface for programmers wanting to incorporate radio control in their programs. Hamlib is not a complete user application, rather, it is a software layer intended to make controlling various radios and other shack hardware much easier. Hamlib will allow authors of such software as logging programs, digital communications programs, or those wanting to develop the ultimate radio control software to concentrate on the user interface and the basic function of the program rather than radio control.
 
-![Hamlib design](http://hamlib.sourceforge.net/images/Hamlib_design.png)
+![Hamlib design](https://hamlib.github.io/images/Hamlib_design.png)
 
 ### Radios with a clone capability ###
 
@@ -30,7 +28,7 @@ Hamlib's focus is on controlling rigs that employ a port and command protocol fo
 English speakers seem to have two alternate pronunciations for our project:
 
 * Hamlib (Ham - lib, long "i", as in library.) IPA style: /'ham læb/
-*  Hamlib (Ham - lib, short "i", as in liberty.) IPA style: /'ham lɪb/ 
+* Hamlib (Ham - lib, short "i", as in liberty.) IPA style: /'ham lɪb/ 
 
 Then again, we have people who say Linux "L-eye-nux" and those who say "L-in-nux"...
 
@@ -44,11 +42,11 @@ Hamlib attempts to solve this problem by presenting a "virtual radio" to the pro
 
 Other devices, such as antenna rotators, can be placed into the hamlib control scheme. Other recent developments include network interface servers and a USB interface capability. Language bindings are provided for C, C++, Perl, Python, and TCL (more to come). 
 
-## Help wanted! ##
+## Help welcome! ##
 
 Hamlib was originally the project of Frank Singleton, VK3FCS/KM5WS and Stéphane Fillod, F8CFE. In the Hamlib 1.1.0 ALPHA announcement, Frank said, "Get on board and help us write the frontend and backend libs for all the rigs out there. If we can talk to it, we want to control it!!"
 
-The latest news is available on Hamlib [News](http://hamlib.sourceforge.net/NEWS).
+The latest news is available on Hamlib [News](https://github.com/Hamlib/Hamlib/blob/master/NEWS).
 
 Discussion and user assistance is carried out on the [hamlib-developer mailing list](https://lists.sourceforge.net/lists/listinfo/hamlib-developer). Archives of the list and alternate ways of viewing the list (via Web page, RSS, or news reader) can be found through the [Gmane Hamlib searchable archive](http://dir.gmane.org/gmane.linux.hams.hamlib.devel). 
 
