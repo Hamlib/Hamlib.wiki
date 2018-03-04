@@ -1,17 +1,17 @@
 # Ham Radio Control Libraries #
 The following pages are part of the Hamlib Wiki:
 
-[Download] Links to the latest stable and older releases of Hamlib.
-[FAQ] Some Frequently Asked Questions about Hamlib.
-[Documentation] API, utilities, and other documentation.
-[Licensing] Important legal information.
-[Supported Radios] Current radio support.
-[Radio Specific Notes] Details on some radio backends.
-[Supported Rotators] Current rotator support (incomplete).
-[Rotator Specific Notes] Details on some rotor backends.
-[Applications and Screen Shots] Some of the programs reported to use Hamlib.
-[Network Device Control] Control via TCP sockets.
-[Credits]  Contributors of special note.
+[Download](https://github.com/Hamlib/Hamlib/wiki/Download) Links to the latest stable and older releases of Hamlib.  
+[FAQ](https://github.com/Hamlib/Hamlib/wiki/FAQ) Some Frequently Asked Questions about Hamlib.  
+[Documentation](https://github.com/Hamlib/Hamlib/wiki/Documentation) API, utilities, and other documentation.  
+[Licensing](https://github.com/Hamlib/Hamlib/wiki/Licensing) Important legal information.  
+[Supported Radios](https://github.com/Hamlib/Hamlib/wiki/Supported-Radios) Current radio support.  
+[Radio Specific Notes](https://github.com/Hamlib/Hamlib/wiki/Radio-Specific-Notes) Details on some radio backends.  
+[Supported Rotators](https://github.com/Hamlib/Hamlib/wiki/Supported-Rotators) Current rotator support (incomplete).  
+[Rotator Specific Notes](https://github.com/Hamlib/Hamlib/wiki/Rotator-Specific-Notes) Details on some rotor backends.  
+[Applications and Screen Shots](https://github.com/Hamlib/Hamlib/wiki/Applications-and-Screen-Shots) Some of the programs reported to use Hamlib.  
+[Network Device Control](https://github.com/Hamlib/Hamlib/wiki/Network-Device-Control) Control via TCP sockets.  
+[Credits](https://github.com/Hamlib/Hamlib/wiki/Credits)  Contributors of special note.  
 
 [TOC]
 
