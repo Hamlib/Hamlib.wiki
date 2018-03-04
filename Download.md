@@ -1,20 +1,42 @@
 # Hamlib downloads #
 Latest stable release and older releases and Git SCM snapshots.
 
-[TOC]
-
 ## Latest release ##
 With the release of Hamlib 3.0 a new numbering scheme has been adopted.  Essentially, 3.0 can be thought of as Hamlib 1.3.0 with just the leading "1." dropped from the version numbering scheme.  Care has been taken to keep 3.0 binary compatible with the 1.2 releases.  As a result, programs linked to any of the later 1.2.*X* releases should work with 3.0 without recompiling.
 
-### 19 Sep 2015 ###
-Source tarball:
-[hamlib-3.0.tar.gz](http://downloads.sourceforge.net/project/hamlib/hamlib/3.0/hamlib-3.0.tar.gz)
+### [3.1](https://github.com/Hamlib/Hamlib/tree/3.1) ###
 
-Self extracting Windows 32  DLL and Hamlib utilities binary release with installer :
-[hamlib-w32-3.0.exe](http://downloads.sourceforge.net/project/hamlib/hamlib/3.0/hamlib-w32-3.0.exe)
+#### Release notes ####
 
-Windows 32 DLL and Hamlib utilities binary release: 
-[hamlib-w32-3.0.zip](http://downloads.sourceforge.net/project/hamlib/hamlib/3.0/hamlib-w32-3.0.zip)
+Version 3.1 2016-12-31
+* Fix kenwood_set_mode for ts590s and mode CW, RTTY or AM.  Tks Tom, DL1JBE
+* Proper IPV6 and dual stack networking. Bill, G4WJS
+* Add a new command line option '--no-restore-ai' ('-n') to rigctl.  Bill, G4WJS
+* Fix missing PKTUSB mode setting code for FT-817 & FT-897.  Bill, G4WJS
+* New Prosistel rotor backend from IZ7CRX
+* Install daemon man files to man1.  Nate, N0NB
+* Migrate from libusb-0.1 to libusb-1.0.  Stephane, F8CFE
+* Added support for Icom IC-2730.  robinolejnik
+* Added support for the Icom IC-7300. Mike, W9MDB
+* Add send_morse to icom rigs.  Mike, W9MDB
+* added instructions how to compile on OSX. DH1TW
+* New Perseus model.  Stephane, F8CFE
+* Added Lua binding and demo script.  Ervin, HA2OS
+* Added test to support Flex 6300.  Bill, KB4AAA
+* Many bug fixes and feature enhancements to the code base.  See the Git commit log for complete details.
+
+## Older stable releases ##
+As these versions are still found in many Linux distributions, their information is included.
+
+### [3.0.1](https://github.com/Hamlib/Hamlib/releases/tag/3.0.1) ###
+
+#### Release notes ####
+
+Version 3.0.1 2016-01-06
+* Fix kenwood_set_mode for ts590s and mode CW, RTTY or AM.  TNX Tom, DL1JBE
+* Increase retries for many Kenwood radios.  Validate Yaesu newcat commands.  TNX Bill, G4WJS
+
+### [3.0](https://github.com/Hamlib/Hamlib/releases/tag/3.0) ###
 
 #### Release notes ####
 
@@ -41,15 +63,7 @@ Version 3.0 2015-09-20
 * New rotor, cnctrk by KI4SBL
 * Many backend fixes and updates from many contributors (see Git log for complete details).
 
-## Older stable release ##
-As this version is still found in many Linux distributions, its information is included.
-
-### 02 November 2012 ###
-Source tarball:
-[hamlib-1.2.15.3.tar.gz](https://downloads.sourceforge.net/project/hamlib/hamlib/1.2.15.3/hamlib-1.2.15.3.tar.gz)
-
-Win32 DLL and Hamlib utilities binary release:
-[hamlib-win32-1.2.15.3.zip](https://downloads.sourceforge.net/project/hamlib/hamlib/1.2.15.3/hamlib-win32-1.2.15.3.zip)
+### [1.2.15.3](https://sourceforge.net/projects/hamlib/files/hamlib/1.2.15.3/) ###
 
 #### Release notes ####
 Version 1.2.15.3 2012-11-01
@@ -62,7 +76,7 @@ Version 1.2.15.3 2012-11-01
 * ADAT updates from Frank, DG1SBG, needed for stable operation. 
 
 ## Prior releases ##
-Any release of Hamlib may be downloaded through the [Hamlib project files](http://sourceforge.net/project/showfiles.php?group_id=8305) page. 
+Any release of Hamlib may be downloaded through the SourceForge.net [Hamlib project files](http://sourceforge.net/project/showfiles.php?group_id=8305) page. 
 
 ## Git snapshot ##
 Reserved for the "brave", the snapshot can be unstable, but it usually works, i.e. it should compile but could contain logical errors and incomplete implementations of features (work in progress). The purpose for its daily release is testing. Please do not distribute or base a binary release from it. Also be sure to read the README.betatester file when trying the snapshot for the first time. Reports of success and errors sent to the Hamlib Developer mailing list will be greatly appreciated and encourage improved rig support. The snapshot is updated daily around 1130 hours UTC (1030z during CDT in USA) at which time the previous day's file is deleted and the new one is uploaded. 
@@ -71,7 +85,7 @@ Reserved for the "brave", the snapshot can be unstable, but it usually works, i.
 
 Embedded in the filename are the shorthand Git SHA1 of the latest commit and the date the snapshot was made (if it's more than a couple of days old, please notify us). Also on the page is a link to the Git revision log from Source Forge. Thanks to Kamal, KA6MAL, for the suggestions. 
 
-Also built and uploaded are daily snapshots built for Windws 32 bit installations both in a .ZIP archive and a .EXE self extracting installer.  At this time 64 bit snapshots are not built due to Hamlib's use of the older *libusb* for which no Windows 63 bit port is available.  When Hamlib is ported to the newer version of *libusb*, Windows 64 bit builds will become available.
+Also built and uploaded are daily snapshots built for Windws 32 and 64 bit installations both in a .ZIP archive and a .EXE self extracting installer.  ~~At this time 64 bit snapshots are not built due to Hamlib's use of the older *libusb* for which no Windows 63 bit port is available.  When Hamlib is ported to the newer version of *libusb*, Windows 64 bit builds will become available.~~
 
 ## Links ##
 The following links are representative of the various distributions that package and distribute Hamlib.  It is certainly not an exhaustive list!
@@ -83,8 +97,11 @@ The following links are representative of the various distributions that package
  * [Debian package tracker](https://tracker.debian.org/pkg/hamlib)
  * [Ubuntu-hams group](https://launchpad.net/~ubuntu-hams)
  * [Fedora Package page](https://admin.fedoraproject.org/pkgdb/package/hamlib/)
+ * [SlackBuilds.org (Slackware)](https://slackbuilds.org/repository/14.2/ham/hamlib/)
  * [Hamsoft entry](http://radio.linux.org.au/pkgdetail.phtml?pkgid=243)
  * [Ohloh entry](https://www.openhub.net/p/hamlib)
  * [Gmane entry](http://dir.gmane.org/gmane.linux.hams.hamlib.devel), with mailing-list stats, feeds, etc.
- * [Sourceforge mailing-lists of Hamlib](https://sourceforge.net/p/hamlib/mailman/)
+
+### Contacting the Hamlib developers ###
+ * [Sourceforge developer/user mailing-list of Hamlib](https://sourceforge.net/p/hamlib/mailman/)
  * The IRC channel is #hamlib on irc.ipv6.freenode.net or irc.freenode.net 
