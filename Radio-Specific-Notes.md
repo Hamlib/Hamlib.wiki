@@ -1,8 +1,6 @@
 # Radio Specific Notes
 This section details various notes on radio backends regarding backend or hardware limitations and bugs noted when using the backend to control a given piece of hardware. 
 
-[TOC]
-
 ## FT-747
 *From Chris Bryant, G3WIE, regarding the ft747 backend.*
 
