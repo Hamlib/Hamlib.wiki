@@ -1,8 +1,6 @@
 # Rotator Specific Notes
 This section details various notes on rotor backends regarding backend or hardware limitations and bugs noted when using the backend to control a given piece of hardware. 
 
-[TOC]
-
 ## EA4TX Controller Notes
 *From Chris Bryant, G3WIE, regarding the **ars** backend* 
 
