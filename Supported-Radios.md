@@ -1,8 +1,6 @@
 # Supported Radios
 Many individual radio models are supported by Hamlib.  Most are in a collective group related either by manufacuturer or command protocol.  The idea behind Hamlib is to present one common API for controlling the radios regardless of their native protocol.
 
-[TOC]
-
 ## Model list from rigctl
 
 As of Hamlib 3.0.1, the list of supported radios:
