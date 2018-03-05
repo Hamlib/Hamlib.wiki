@@ -1,8 +1,6 @@
 # Hamlib Documentation 
 On this page are links to the generated Hamlib documentation and manual pages of the Hamlib utility programs converted to PDF. 
 
-[TOC]
-
 ## Hamlib manual
 
 A new manual covering Hamlib is being written.  It is planned to replaced the Doxygen generated API reference and the manual files in the sections below.
