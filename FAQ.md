@@ -144,6 +144,6 @@ Be careful, that kind of minor flaw can make your life a hell. I advise you to h
 3.  At rigctl prompt, issue "get_level" ('l' in short) of the level RAWSTR.
 4.   Write down the S-level read on radio front panel, and the RAWSTR value retrieved.
 5.   Repeat from step 2 with S9 and S9+60dB. Actually the more plots, the better, otherwise Hamlib does interpolation.
-6.   Send the table to the [hamlib-developer mailing list](hamlib-developer@lists.sourceforge.net) and it will be added in the next release of Hamlib. 
+6.   Send the table to the [Hamlib Developer mailing list](hamlib-developer@lists.sourceforge.net) and it will be added in the next release of Hamlib. 
 
 **NB:** Be aware, the S-Meter of radios is far from being accurate. For owners with a fully equipped lab, you may want to make the up-mentioned measurements with a good Signal Generator and a set of calibrated attenuators. Greg W8WWV has an [insightful page about S-Meters](http://www.seed-solutions.com/gregordy/Amateur%20Radio/Experimentation/SMeterBlues.htm). 
