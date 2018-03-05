@@ -13,7 +13,7 @@ Hamlib is written to support programmers who are writing rig control, logging, a
 
 ## I downloaded or purchased a program that uses Hamlib; where do I get support?
 
-First, contact the application developer as they will be able to determine the source of the issue.  If it turns out to be a problem with Hamlib, you're invited to post your to the Hamlib developer mailing list.  Often this leads to a fix or enhancement for your particular device.  We do wish to encourage those users interested in testing their rigs to post to the list as we develop support in the associated backend(s).
+First, contact the application developer as they will be able to determine the source of the issue.  If it turns out to be a problem with Hamlib, you're invited to post your question to the Hamlib developer mailing list.  Often this leads to a fix or enhancement for your particular device.  We do wish to encourage those users interested in testing their rigs to post to the list as we develop support in the associated backend(s).
 
 ## What platforms are supported?
 
