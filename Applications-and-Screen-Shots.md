@@ -1,15 +1,13 @@
 # Applications
 ## Applications/Screenshots
 
-[TOC]
-
 ### CatBkt
-[CatBkt](http://www.maniaradio.it/en/catbkt.html) is a multi-rig CAT control program for Windows (or Linux/Wine). Developed by Mauro, IZ2BKT.
+[CatBkt](http://www.maniaradio.it/en/catbkt.html) is a multi-rig CAT control program for Windows (or Linux with Wine). Developed by Mauro, IZ2BKT.
 
 ![](https://hamlib.github.io/screen_shots/CatBkt_en.gif)
 
 ### CQRLOG
-[CQRLOG](http://www.cqrlog.com/), an advanced ham radio logger based on Firebird database. It provides radio control based on Hamlib, DX cluster connection, QRZ callbook (web version), a grayliner, ON6DP QSL manager database support and a most accurate country resolution algorithm based on country tables developed by OK1RR. CQRlog is strongly focused on easy operation and maintenance. Developed by Petr Hlozek, OK2CQR and Martin Kratoska, OK1RR.
+[CQRLOG](http://www.cqrlog.com/), an advanced ham radio logger using the MySQL/Mariadb database. It provides radio control based on Hamlib, DX cluster connection, QRZ callbook (web version), a grayliner, ON6DP QSL manager database support and a most accurate country resolution algorithm based on country tables developed by OK1RR. CQRlog is strongly focused on easy operation and maintenance. Developed by Petr Hlozek, OK2CQR and Martin Kratoska, OK1RR.
 
 ![](https://hamlib.github.io/screen_shots/Cqrlog.png)
 
