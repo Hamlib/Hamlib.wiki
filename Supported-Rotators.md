@@ -15,6 +15,7 @@ Currently supported:
 * ts7400 by LA7LKA
 * Celestron NexStar, e.g. Orion TeleTrack AZ-G GoTo Telescope Mount
 * AMSAT IF-100 
+* SkyWatcher AllView using Celestron NexStar backend
 
 If you would like to see your favorite rotator controller supported, please feel free to contact us through the [hamlib-developer mailing-list](hamlib-developer@lists.sourceforge.net). 
 
