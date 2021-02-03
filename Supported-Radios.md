@@ -1,236 +1,295 @@
 # Supported Radios
-Many individual radio models are supported by Hamlib.  Most are in a collective group related either by manufacuturer or command protocol.  The idea behind Hamlib is to present one common API for controlling the radios regardless of their native protocol.
+
+Many individual radio models are supported by Hamlib.  Most are in a
+collective group related either by manufacuturer or command protocol.  The
+idea behind Hamlib is to present one common API for controlling the radios
+regardless of their native protocol.
 
 ## Model list from rigctl
 
-As of Hamlib 3.0.1, the list of supported radios:
+As of Hamlib 4.1, the list of supported radios:
 
 ```
- Rig #  Mfg                    Model                   Version         Status
-     1  Hamlib                 Dummy                   0.5             Beta
-     2  Hamlib                 NET rigctl              0.3             Beta
-   101  Yaesu                  FT-847                  0.5             Beta
-   103  Yaesu                  FT-1000D                0.0.6           Alpha
-   104  Yaesu                  MARK-V FT-1000MP        0.0.5           Alpha
-   105  Yaesu                  FT-747GX                0.4.1           Beta
-   106  Yaesu                  FT-757GX                0.4.1           Beta
-   107  Yaesu                  FT-757GXII              0.4             Stable
-   109  Yaesu                  FT-767GX                1.0             Stable
-   110  Yaesu                  FT-736R                 0.3             Stable
-   111  Yaesu                  FT-840                  0.1             Untested
-   113  Yaesu                  FT-900                  0.1             Untested
-   114  Yaesu                  FT-920                  2010-08-23      Stable
-   115  Yaesu                  FT-890                  0.1             Stable
-   116  Yaesu                  FT-990                  0.2.1           Alpha
-   117  Yaesu                  FRG-100                 0.4             Beta
-   118  Yaesu                  FRG-9600                0.2             Untested
-   119  Yaesu                  FRG-8800                0.2             Untested
-   120  Yaesu                  FT-817                  0.5.1           Beta
-   121  Yaesu                  FT-100                  0.4.1           Beta
-   122  Yaesu                  FT-857                  0.5             Beta
-   123  Yaesu                  FT-897                  0.3.3           Beta
-   124  Yaesu                  FT-1000MP               0.1.1           Beta
-   125  Yaesu                  MARK-V Field FT-1000MP  0.0.5           Alpha
-   126  Yaesu                  VR-5000                 0.2             Alpha
-   127  Yaesu                  FT-450                  0.22.1          Beta
-   128  Yaesu                  FT-950                  0.22.2          Stable
-   129  Yaesu                  FT-2000                 0.22.1          Stable
-   130  Yaesu                  FTDX-9000               0.22.1          Untested
-   131  Yaesu                  FT-980                  0.1             Alpha
-   132  Yaesu                  FT-DX5000               0.22            Alpha
-   133  Vertex Standard        VX-1700                 1.1             Alpha
-   134  Yaesu                  FT-1200                 0.22.1          Stable
-   135  Yaesu                  FT-991                  0.22.4          Beta
-   201  Kenwood                TS-50S                  0.9             Untested
-   202  Kenwood                TS-440                  0.9.0.6.1       Alpha
-   203  Kenwood                TS-450S                 0.9.1           Beta
-   204  Kenwood                TS-570D                 0.9.2           Stable
-   205  Kenwood                TS-690S                 0.9.1           Beta
-   206  Kenwood                TS-711                  0.9.0.6.1       Untested
-   207  Kenwood                TS-790                  0.9.2           Alpha
-   208  Kenwood                TS-811                  0.9.0.6.1       Untested
-   209  Kenwood                TS-850                  0.9.1           Beta
-   210  Kenwood                TS-870S                 0.9.0           Beta
-   211  Kenwood                TS-940S                 0.9.7           Alpha
-   213  Kenwood                TS-950SDX               0.9             Beta
-   214  Kenwood                TS-2000                 0.9.4           Beta
-   215  Kenwood                R-5000                  0.6.1           Alpha
-   216  Kenwood                TS-570S                 0.9.1           Stable
-   217  Kenwood                TH-D7A                  0.5             Alpha
-   219  Kenwood                TH-F6A                  0.5             Beta
-   220  Kenwood                TH-F7E                  0.5.1           Beta
-   221  Elecraft               K2                      20120615        Beta
-   222  Kenwood                TS-930                  0.9             Untested
-   223  Kenwood                TH-G71                  0.5             Beta
-   224  Kenwood                TS-680S                 0.9.1           Beta
-   225  Kenwood                TS-140S                 0.9.1           Beta
-   226  Kenwood                TM-D700                 0.5             Beta
-   227  Kenwood                TM-V7                   0.5             Beta
-   228  Kenwood                TS-480                  0.9.5           Untested
-   229  Elecraft               K3/KX3                  20130118        Beta
-   230  Kenwood                TRC-80                  0.9             Alpha
-   231  Kenwood                TS-590S                 0.9.1           Beta
-   232  SigFox                 Transfox                20111223        Alpha
-   233  Kenwood                TH-D72A                 0.5.1           Alpha
-   234  Kenwood                TM-D710                 0.5             Untested
-   236  FlexRadio              6xxx                    20130717        Beta
-   237  Kenwood                TS-590SG                0.9.1           Beta
-   238  Elecraft               XG3                     20150101        Beta
-   239  Kenwood                TS-990s                 0.9.1           Beta
-   302  Icom                   IC-1275                 0.7             Beta
-   303  Icom                   IC-271                  0.7             Untested
-   304  Icom                   IC-275                  0.7.1           Beta
-   306  Icom                   IC-471                  0.7             Untested
-   307  Icom                   IC-475                  0.7.1           Beta
-   309  Icom                   IC-706                  0.7.1           Untested
-   310  Icom                   IC-706MkII              0.7.1           Untested
-   311  Icom                   IC-706MkIIG             0.7.2           Stable
-   312  Icom                   IC-707                  0.7             Untested
-   313  Icom                   IC-718                  0.7.1           Beta
-   314  Icom                   IC-725                  0.7.1           Stable
-   315  Icom                   IC-726                  0.7             Stable
-   316  Icom                   IC-728                  0.7             Untested
-   319  Icom                   IC-735                  0.7.1           Beta
-   320  Icom                   IC-736                  0.7             Untested
-   321  Icom                   IC-737                  0.7             Untested
-   322  Icom                   IC-738                  0.7             Untested
-   323  Icom                   IC-746                  0.7.1           Beta
-   324  Icom                   IC-751                  0.7.1           Beta
-   326  Icom                   IC-756                  0.7.1           Alpha
-   327  Icom                   IC-756PRO               0.7             Untested
-   328  Icom                   IC-761                  0.7.1           Stable
-   329  Icom                   IC-765                  0.7             Stable
-   330  Icom                   IC-775                  0.7.1           Untested
-   331  Icom                   IC-781                  0.7.1           Untested
-   332  Icom                   IC-820H                 0.7             Alpha
-   334  Icom                   IC-821H                 0.7             Alpha
-   335  Icom                   IC-970                  0.7             Untested
-   336  Icom                   IC-R10                  0.7             Untested
-   337  Icom                   IC-R71                  0.7             Untested
-   338  Icom                   IC-R72                  0.7             Untested
-   339  Icom                   IC-R75                  0.7             Beta
-   340  Icom                   IC-R7000                0.7.0           Alpha
-   341  Icom                   IC-R7100                0.7.0           Untested
-   342  Icom                   ICR-8500                0.7.1           Beta
-   343  Icom                   IC-R9000                0.7.1           Alpha
-   344  Icom                   IC-910                  0.7.1           Beta
-   345  Icom                   IC-78                   0.7             Untested
-   346  Icom                   IC-746PRO               0.7             Stable
-   347  Icom                   IC-756PROII             0.7             Alpha
-   351  Ten-Tec                Omni VI Plus            0.2             Beta
-   352  Optoelectronics        OptoScan535             0.3             Beta
-   353  Optoelectronics        OptoScan456             0.3             Beta
-   354  Icom                   IC ID-1                 0.7             Untested
-   355  Icom                   IC-703                  0.7             Untested
-   356  Icom                   IC-7800                 0.7.2           Untested
-   357  Icom                   IC-756PROIII            0.7.1           Beta
-   358  Icom                   IC-R20                  0.7             Untested
-   360  Icom                   IC-7000                 0.7.2           Beta
-   361  Icom                   IC-7200                 0.7             Beta
-   362  Icom                   IC-7700                 0.7.1           Stable
-   363  Icom                   IC-7600                 0.7             Beta
-   364  Ten-Tec                Delta II                0.1             Untested
-   365  Icom                   IC-92D                  0.7             Untested
-   366  Icom                   IC-R9500                0.7.1           Untested
-   367  Icom                   IC-7410                 0.7             Untested
-   368  Icom                   IC-9100                 0.7             Untested
-   369  Icom                   IC-RX7                  0.7             Untested
-   370  Icom                   IC-7100                 0.7             Untested
-   371  Icom                   ID-5100                 0.7             Untested
-   401  Icom                   IC-PCR1000              0.8             Beta
-   402  Icom                   IC-PCR100               0.8             Beta
-   403  Icom                   IC-PCR1500              0.8             Beta
-   404  Icom                   IC-PCR2500              0.8             Beta
-   501  AOR                    AR8200                  0.6.1           Alpha
-   502  AOR                    AR8000                  0.6.1           Beta
-   503  AOR                    AR7030                  0.4.1           Beta
-   504  AOR                    AR5000                  0.6.1           Beta
-   505  AOR                    AR3030                  0.4             Untested
-   506  AOR                    AR3000A                 0.5             Beta
-   508  AOR                    AR2700                  0.6             Untested
-   513  AOR                    AR8600                  0.6.1           Beta
-   514  AOR                    AR5000A                 0.6             Alpha
-   515  AOR                    AR7030 Plus             0.1             Beta
-   516  AOR                    SR2200                  0.1             Beta
-   605  JRC                    NRD-525                 0.1             Alpha
-   606  JRC                    NRD-535D                0.6             Stable
-   607  JRC                    NRD-545 DSP             0.6             Beta
-   801  Uniden                 BC780xlt                0.3             Untested
-   802  Uniden                 BC245xlt                0.3             Untested
-   803  Uniden                 BC895xlt                0.3             Untested
-   804  Radio Shack            PRO-2052                0.3             Untested
-   806  Uniden                 BC250D                  0.3             Untested
-   810  Uniden                 BCD-396T                0.3             Alpha
-   811  Uniden                 BCD-996T                0.3             Alpha
-   812  Uniden                 BC898T                  0.3             Untested
-   902  Drake                  R-8A                    0.5.1           Beta
-   903  Drake                  R-8B                    0.5             Untested
-  1004  Lowe                   HF-235                  0.3             Alpha
-  1103  Racal                  RA6790/GM               0.1             Untested
-  1105  Racal                  RA3702                  0.1             Alpha
-  1204  Watkins-Johnson        WJ-8888                 0.2             Untested
-  1402  Skanti                 TRP8000                 0.2             Untested
-  1404  Skanti                 TRP 8255 S R            0.1             Untested
-  1501  Winradio               WR-1000                 0.6             Untested
-  1502  Winradio               WR-1500                 0.6             Untested
-  1503  Winradio               WR-1550                 0.6             Untested
-  1504  Winradio               WR-3100                 0.6             Untested
-  1505  Winradio               WR-3150                 0.6             Untested
-  1506  Winradio               WR-3500                 0.6             Untested
-  1507  Winradio               WR-3700                 0.6             Untested
-  1509  Winradio               WR-G313                 0.1             Alpha
-  1601  Ten-Tec                TT-550                  0.2             Beta
-  1602  Ten-Tec                TT-538 Jupiter          0.7             Beta
-  1603  Ten-Tec                RX-320                  0.6             Stable
-  1604  Ten-Tec                RX-340                  0.3             Untested
-  1605  Ten-Tec                RX-350                  0.1             Untested
-  1607  Ten-Tec                TT-516 Argonaut V       0.2             Stable
-  1608  Ten-Tec                TT-565 Orion            0.5             Beta
-  1609  Ten-Tec                TT-585 Paragon          0.3             Beta
-  1611  Ten-Tec                TT-588 Omni VII         0.5             Stable
-  1612  Ten-Tec                RX-331                  0.1             Beta
-  1613  Ten-Tec                TT-599 Eagle            0.4             Untested
-  1701  Alinco                 DX-77                   0.7             Beta
-  1801  Kachina                505DSP                  0.3             Alpha
-  2201  TAPR                   DSP-10                  0.2             Alpha
-  2301  Flex-radio             SDR-1000                0.2             Untested
-  2303  DTTS Microwave Society DttSP IPC               0.2             Alpha
-  2304  DTTS Microwave Society DttSP UDP               0.2             Alpha
-  2401  RFT                    EKD-500                 0.4             Alpha
-  2501  Elektor                Elektor 3/04            0.4             Stable
-  2502  SAT-Schneider          DRT1                    0.2             Beta
-  2503  Coding Technologies    Digital World Traveller 0.1             Untested
-  2506  AmQRP                  DDS-60                  0.1             Alpha
-  2507  Elektor                Elektor SDR-USB         0.3.1           Stable
-  2508  mRS                    miniVNA                 0.1             Alpha
-  2509  SoftRock               Si570 AVR-USB           0.2             Beta
-  2511  KTH-SDR kit            Si570 PIC-USB           0.2             Beta
-  2512  FiFi                   FiFi-SDR                0.5             Beta
-  2513  AMSAT-UK               FUNcube Dongle          0.2             Beta
-  2514  N2ADR                  HiQSDR                  0.1             Untested
-  2515  Funkamatuer            FA-SDR                  0.1             Alpha
-  2516  AE9RB                  Si570 Peaberry V1       0.2             Beta
-  2517  AE9RB                  Si570 Peaberry V2       0.2             Beta
-  2518  AMSAT-UK               FUNcube Dongle Pro+     0.2             Beta
-  2601  Video4Linux            SW/FM radio             0.2.1           Beta
-  2602  Video4Linux2           SW/FM radio             0.2.1           Alpha
-  2701  Rohde&Schwarz          ESMC                    0.1             Alpha
-  2702  Rohde&Schwarz          EB200                   0.1             Untested
-  2801  Philips/Simoco         PRM8060                 0.1             Alpha
-  2901  ADAT www.adat.ch       ADT-200A                1.36            Beta
-  3001  Icom                   IC-M700PRO              0.1             Alpha
-  3002  Icom                   IC-M802                 0.1             Untested
-  3003  Icom                   IC-M710                 0.1             Untested
+ Rig #  Mfg                    Model                   Version         Status      Macro
+     1  Hamlib                 Dummy                   20200606.0      Stable      RIG_MODEL_DUMMY
+     2  Hamlib                 NET rigctl              20210108.0      Stable      RIG_MODEL_NETRIGCTL
+     4  FLRig                  FLRig                   20210128.0      Stable      RIG_MODEL_FLRIG
+     5  TRXManager             TRXManager 5.7.630+     20200329.0      Stable      RIG_MODEL_TRXMANAGER_RIG
+     6  Hamlib                 Dummy No VFO            20200606.0      Stable      RIG_MODEL_DUMMY_NOVFO
+  1001  Yaesu                  FT-847                  20200509.0      Stable      RIG_MODEL_FT847
+  1003  Yaesu                  FT-1000D                20210120.0      Stable      RIG_MODEL_FT1000D
+  1004  Yaesu                  MARK-V FT-1000MP        20210120.0      Stable      RIG_MODEL_FT1000MPMKV
+  1005  Yaesu                  FT-747GX                20200323.0      Beta        RIG_MODEL_FT747
+  1006  Yaesu                  FT-757GX                20200325.0      Beta        RIG_MODEL_FT757
+  1007  Yaesu                  FT-757GXII              20200325.0      Stable      RIG_MODEL_FT757GXII
+  1009  Yaesu                  FT-767GX                20200325.0      Stable      RIG_MODEL_FT767
+  1010  Yaesu                  FT-736R                 20200113.0      Stable      RIG_MODEL_FT736R
+  1011  Yaesu                  FT-840                  20200323.0      Stable      RIG_MODEL_FT840
+  1013  Yaesu                  FT-900                  20200323.0      Stable      RIG_MODEL_FT900
+  1014  Yaesu                  FT-920                  20100823.0      Stable      RIG_MODEL_FT920
+  1015  Yaesu                  FT-890                  20200323.0      Stable      RIG_MODEL_FT890
+  1016  Yaesu                  FT-990                  20201009.0      Alpha       RIG_MODEL_FT990
+  1017  Yaesu                  FRG-100                 20160409.0      Beta        RIG_MODEL_FRG100
+  1018  Yaesu                  FRG-9600                20160409.0      Untested    RIG_MODEL_FRG9600
+  1019  Yaesu                  FRG-8800                20160409.0      Untested    RIG_MODEL_FRG8800
+  1020  Yaesu                  FT-817                  20201015.0      Stable      RIG_MODEL_FT817
+  1021  Yaesu                  FT-100                  20210110.0      Stable      RIG_MODEL_FT100
+  1022  Yaesu                  FT-857                  20201215.0      Stable      RIG_MODEL_FT857
+  1023  Yaesu                  FT-897                  20201215.0      Stable      RIG_MODEL_FT897
+  1024  Yaesu                  FT-1000MP               20210120.0      Stable      RIG_MODEL_FT1000MP
+  1025  Yaesu                  MARK-V Field FT-1000MP  20210120.0      Stable      RIG_MODEL_FT1000MPMKVFLD
+  1026  Yaesu                  VR-5000                 20200505.0      Alpha       RIG_MODEL_VR5000
+  1027  Yaesu                  FT-450                  20210130.0      Stable      RIG_MODEL_FT450
+  1028  Yaesu                  FT-950                  20210130.1      Stable      RIG_MODEL_FT950
+  1029  Yaesu                  FT-2000                 20210130.0      Stable      RIG_MODEL_FT2000
+  1030  Yaesu                  FTDX-9000               20210130.0      Untested    RIG_MODEL_FT9000
+  1031  Yaesu                  FT-980                  20200114.0      Alpha       RIG_MODEL_FT980
+  1032  Yaesu                  FTDX-5000               20210130.0      Stable      RIG_MODEL_FTDX5000
+  1033  Vertex Standard        VX-1700                 20200320.0      Alpha       RIG_MODEL_VX1700
+  1034  Yaesu                  FTDX-1200               20210130.1      Stable      RIG_MODEL_FTDX1200
+  1035  Yaesu                  FT-991                  20210130.2      Stable      RIG_MODEL_FT991
+  1036  Yaesu                  FT-891                  20210130.3      Stable      RIG_MODEL_FT891
+  1037  Yaesu                  FTDX-3000               20210130.2      Stable      RIG_MODEL_FTDX3000
+  1038  Yaesu                  FT-847UNI               20200509.0      Stable      RIG_MODEL_FT847UNI
+  1039  Yaesu                  FT-600                  20201009.0      Beta        RIG_MODEL_FT600
+  1040  Yaesu                  FTDX-101D               20210130.8z     Stable      RIG_MODEL_FTDX101D
+  1041  Yaesu                  FT-818                  20200710.0      Stable      RIG_MODEL_FT818
+  1042  Yaesu                  FTDX-10                 20210130.0      Alpha       RIG_MODEL_FTDX10
+  1043  Yaesu                  FT-897D                 20210103.0      Beta        RIG_MODEL_FT897D
+  2001  Kenwood                TS-50S                  20201231.0      Alpha       RIG_MODEL_TS50
+  2002  Kenwood                TS-440S                 20200407.0      Stable      RIG_MODEL_TS440
+  2003  Kenwood                TS-450S                 20201231.0      Beta        RIG_MODEL_TS450S
+  2004  Kenwood                TS-570D                 20201231.0      Stable      RIG_MODEL_TS570D
+  2005  Kenwood                TS-690S                 20201231.0      Stable      RIG_MODEL_TS690S
+  2006  Kenwood                TS-711                  20201231.0      Untested    RIG_MODEL_TS711
+  2007  Kenwood                TS-790                  20201231.0      Stable      RIG_MODEL_TS790
+  2008  Kenwood                TS-811                  20201231.0      Untested    RIG_MODEL_TS811
+  2009  Kenwood                TS-850                  20201231.0      Beta        RIG_MODEL_TS850
+  2010  Kenwood                TS-870S                 20201231.0      Stable      RIG_MODEL_TS870S
+  2011  Kenwood                TS-940S                 20201231.0      Stable      RIG_MODEL_TS940
+  2012  Kenwood                TS-950S                 20201231.0      Stable      RIG_MODEL_TS950S
+  2013  Kenwood                TS-950SDX               20201231.0      Stable      RIG_MODEL_TS950SDX
+  2014  Kenwood                TS-2000                 20201231.0      Stable      RIG_MODEL_TS2000
+  2015  Kenwood                R-5000                  20200407.0      Alpha       RIG_MODEL_R5000
+  2016  Kenwood                TS-570S                 20201231.0      Stable      RIG_MODEL_TS570S
+  2017  Kenwood                TH-D7A                  20200701.0      Beta        RIG_MODEL_THD7A
+  2019  Kenwood                TH-F6A                  20200701.0      Beta        RIG_MODEL_THF6A
+  2020  Kenwood                TH-F7E                  20200701.0      Beta        RIG_MODEL_THF7E
+  2021  Elecraft               K2                      20201231.0      Beta        RIG_MODEL_K2
+  2022  Kenwood                TS-930                  20201231.0      Untested    RIG_MODEL_TS930
+  2023  Kenwood                TH-G71                  20200701.0      Beta        RIG_MODEL_THG71
+  2024  Kenwood                TS-680S                 20201231.0      Beta        RIG_MODEL_TS680S
+  2025  Kenwood                TS-140S                 20201231.0      Beta        RIG_MODEL_TS140S
+  2026  Kenwood                TM-D700                 20200701.0      Beta        RIG_MODEL_TMD700
+  2027  Kenwood                TM-V7                   20200701.0      Beta        RIG_MODEL_TMV7
+  2028  Kenwood                TS-480                  20201231.0      Stable      RIG_MODEL_TS480
+  2029  Elecraft               K3                      20201231.3      Stable      RIG_MODEL_K3
+  2030  Kenwood                TRC-80                  20201231.0      Alpha       RIG_MODEL_TRC80
+  2031  Kenwood                TS-590S                 20201231.0      Stable      RIG_MODEL_TS590S
+  2032  SigFox                 Transfox                20111223.0      Alpha       RIG_MODEL_TRANSFOX
+  2033  Kenwood                TH-D72A                 20200701.0      Beta        RIG_MODEL_THD72A
+  2034  Kenwood                TM-D710(G)              20201231.0      Beta        RIG_MODEL_TMD710
+  2036  FlexRadio              6xxx                    20201227.0      Stable      RIG_MODEL_F6K
+  2037  Kenwood                TS-590SG                20201231.0      Beta        RIG_MODEL_TS590SG
+  2038  Elecraft               XG3                     20200613.0      Stable      RIG_MODEL_XG3
+  2039  Kenwood                TS-990s                 20201231.0      Beta        RIG_MODEL_TS990S
+  2040  OpenHPSDR              PiHPSDR                 20201231.0      Stable      RIG_MODEL_HPSDR
+  2041  Kenwood                TS-890S                 20201231.0      Stable      RIG_MODEL_TS890S
+  2042  Kenwood                TH-D74                  20201231.0      Alpha       RIG_MODEL_THD74
+  2043  Elecraft               K3S                     20201231.2      Stable      RIG_MODEL_K3S
+  2044  Elecraft               KX2                     20201231.2      Beta        RIG_MODEL_KX2
+  2045  Elecraft               KX3                     20201231.2      Beta        RIG_MODEL_KX3
+  2046  Hilberling             PT-8000A                20201231.0      Beta        RIG_MODEL_PT8000A
+  2047  Elecraft               K4                      20201231.2      Alpha       RIG_MODEL_K4
+  2048  FlexRadio/ANAN         PowerSDR/Thetis         20201231.0      Stable      RIG_MODEL_POWERSDR
+  3002  Icom                   IC-1275                 20210129.0      Beta        RIG_MODEL_IC1275
+  3003  Icom                   IC-271                  20210129.0      Untested    RIG_MODEL_IC271
+  3004  Icom                   IC-275                  20210129.0      Beta        RIG_MODEL_IC275
+  3006  Icom                   IC-471                  20210129.0      Untested    RIG_MODEL_IC471
+  3007  Icom                   IC-475                  20210129.0      Beta        RIG_MODEL_IC475
+  3009  Icom                   IC-706                  20210129.0      Stable      RIG_MODEL_IC706
+  3010  Icom                   IC-706MkII              20210129.0      Stable      RIG_MODEL_IC706MKII
+  3011  Icom                   IC-706MkIIG             20210129.0      Stable      RIG_MODEL_IC706MKIIG
+  3012  Icom                   IC-707                  20210129.0      Untested    RIG_MODEL_IC707
+  3013  Icom                   IC-718                  20210129.0      Stable      RIG_MODEL_IC718
+  3014  Icom                   IC-725                  20210129.0      Stable      RIG_MODEL_IC725
+  3015  Icom                   IC-726                  20210129.0      Stable      RIG_MODEL_IC726
+  3016  Icom                   IC-728                  20210129.0      Untested    RIG_MODEL_IC728
+  3017  Icom                   IC-729                  20210129.0      Stable      RIG_MODEL_IC729
+  3019  Icom                   IC-735                  20210129.0      Beta        RIG_MODEL_IC735
+  3020  Icom                   IC-736                  20210129.0      Untested    RIG_MODEL_IC736
+  3021  Icom                   IC-737                  20210129.0      Untested    RIG_MODEL_IC737
+  3022  Icom                   IC-738                  20210129.0      Untested    RIG_MODEL_IC738
+  3023  Icom                   IC-746                  20210129.0      Stable      RIG_MODEL_IC746
+  3024  Icom                   IC-751                  20210129.0      Beta        RIG_MODEL_IC751
+  3026  Icom                   IC-756                  20210129.0      Stable      RIG_MODEL_IC756
+  3027  Icom                   IC-756PRO               20210129.0      Stable      RIG_MODEL_IC756PRO
+  3028  Icom                   IC-761                  20210129.0      Stable      RIG_MODEL_IC761
+  3029  Icom                   IC-765                  20210129.0      Stable      RIG_MODEL_IC765
+  3030  Icom                   IC-775                  20210129.0      Untested    RIG_MODEL_IC775
+  3031  Icom                   IC-781                  20210129.0      Untested    RIG_MODEL_IC781
+  3032  Icom                   IC-820H                 20210129.0      Alpha       RIG_MODEL_IC820
+  3034  Icom                   IC-821H                 20210129.0      Beta        RIG_MODEL_IC821H
+  3035  Icom                   IC-970                  20210129.0      Untested    RIG_MODEL_IC970
+  3036  Icom                   IC-R10                  20210129.0      Beta        RIG_MODEL_ICR10
+  3037  Icom                   IC-R71                  20210129.0      Untested    RIG_MODEL_ICR71
+  3038  Icom                   IC-R72                  20210129.0      Untested    RIG_MODEL_ICR72
+  3039  Icom                   IC-R75                  20210129.0      Beta        RIG_MODEL_ICR75
+  3040  Icom                   IC-R7000                20210129.0      Alpha       RIG_MODEL_ICR7000
+  3041  Icom                   IC-R7100                20210129.0      Untested    RIG_MODEL_ICR7100
+  3042  Icom                   ICR-8500                20210129.0      Beta        RIG_MODEL_ICR8500
+  3043  Icom                   IC-R9000                20210129.0      Alpha       RIG_MODEL_ICR9000
+  3044  Icom                   IC-910                  20210129.0      Stable      RIG_MODEL_IC910
+  3045  Icom                   IC-78                   20210129.0      Untested    RIG_MODEL_IC78
+  3046  Icom                   IC-746PRO               20210129.0      Stable      RIG_MODEL_IC746PRO
+  3047  Icom                   IC-756PROII             20210129.0      Stable      RIG_MODEL_IC756PROII
+  3051  Ten-Tec                Omni VI Plus            20210129.0      Beta        RIG_MODEL_OMNIVIP
+  3052  Optoelectronics        OptoScan535             20210129.0      Beta        RIG_MODEL_OS535
+  3053  Optoelectronics        OptoScan456             20210129.0      Beta        RIG_MODEL_OS456
+  3054  Icom                   IC ID-1                 20210129.0      Untested    RIG_MODEL_ICID1
+  3055  Icom                   IC-703                  20210129.0      Stable      RIG_MODEL_IC703
+  3056  Icom                   IC-7800                 20210129.0      Untested    RIG_MODEL_IC7800
+  3057  Icom                   IC-756PROIII            20210129.0      Stable      RIG_MODEL_IC756PROIII
+  3058  Icom                   IC-R20                  20210129.0      Beta        RIG_MODEL_ICR20
+  3060  Icom                   IC-7000                 20210129.1      Stable      RIG_MODEL_IC7000
+  3061  Icom                   IC-7200                 20210129.0      Beta        RIG_MODEL_IC7200
+  3062  Icom                   IC-7700                 20210129.0      Stable      RIG_MODEL_IC7700
+  3063  Icom                   IC-7600                 20210129.0      Stable      RIG_MODEL_IC7600
+  3064  Ten-Tec                Delta II                20210129.0      Untested    RIG_MODEL_DELTAII
+  3065  Icom                   IC-92D                  20210129.0      Untested    RIG_MODEL_IC92D
+  3066  Icom                   IC-R9500                20210129.0      Beta        RIG_MODEL_ICR9500
+  3067  Icom                   IC-7410                 20210129.0      Untested    RIG_MODEL_IC7410
+  3068  Icom                   IC-9100                 20210129.0      Stable      RIG_MODEL_IC9100
+  3069  Icom                   IC-RX7                  20210129.0      Untested    RIG_MODEL_ICRX7
+  3070  Icom                   IC-7100                 20210129.0      Stable      RIG_MODEL_IC7100
+  3071  Icom                   ID-5100                 20210129.0      Untested    RIG_MODEL_ID5100
+  3072  Icom                   IC-2730                 20210129.0      Untested    RIG_MODEL_IC2730
+  3073  Icom                   IC-7300                 20210129.2      Stable      RIG_MODEL_IC7300
+  3074  Microtelecom           Perseus                 20210129.0      Alpha       RIG_MODEL_PERSEUS
+  3075  Icom                   IC-785x                 20210129.0      Beta        RIG_MODEL_IC785x
+  3076  Xeigu                  X108G                   20210129.0      Alpha       RIG_MODEL_X108G
+  3077  Icom                   IC-R6                   20210129.0      Beta        RIG_MODEL_ICR6
+  3078  Icom                   IC-7610                 20210129.0      Stable      RIG_MODEL_IC7610
+  3079  Icom                   IC-R8600                20210129.0      Alpha       RIG_MODEL_ICR8600
+  3080  Icom                   IC-R30                  20210129.0      Alpha       RIG_MODEL_ICR30
+  3081  Icom                   IC-9700                 20210129.1      Stable      RIG_MODEL_IC9700
+  3082  Icom                   ID-4100                 20210129.0      Untested    RIG_MODEL_ID4100
+  3083  Icom                   ID-31                   20210129.0      Untested    RIG_MODEL_ID31
+  3084  Icom                   ID-51                   20210129.0      Untested    RIG_MODEL_ID51
+  3085  Icom                   IC-705                  20210129.0      Stable      RIG_MODEL_IC705
+  4001  Icom                   IC-PCR1000              20200323.0      Beta        RIG_MODEL_PCR1000
+  4002  Icom                   IC-PCR100               20200323.0      Beta        RIG_MODEL_PCR100
+  4003  Icom                   IC-PCR1500              20200323.0      Beta        RIG_MODEL_PCR1500
+  4004  Icom                   IC-PCR2500              20200323.0      Beta        RIG_MODEL_PCR2500
+  5001  AOR                    AR8200                  20200404.0      Alpha       RIG_MODEL_AR8200
+  5002  AOR                    AR8000                  20200404.0      Beta        RIG_MODEL_AR8000
+  5003  AOR                    AR7030                  20200324.0      Beta        RIG_MODEL_AR7030
+  5004  AOR                    AR5000                  20200404.0      Beta        RIG_MODEL_AR5000
+  5005  AOR                    AR3030                  20200113.0      Stable      RIG_MODEL_AR3030
+  5006  AOR                    AR3000A                 20061007.0      Beta        RIG_MODEL_AR3000A
+  5008  AOR                    AR2700                  20200404.0      Untested    RIG_MODEL_AR2700
+  5013  AOR                    AR8600                  20200404.0      Beta        RIG_MODEL_AR8600
+  5014  AOR                    AR5000A                 20200404.0      Alpha       RIG_MODEL_AR5000A
+  5015  AOR                    AR7030 Plus             20200319.0      Beta        RIG_MODEL_AR7030P
+  5016  AOR                    SR2200                  20200404.0      Beta        RIG_MODEL_SR2200
+  6005  JRC                    NRD-525                 20200320.0      Alpha       RIG_MODEL_NRD525
+  6006  JRC                    NRD-535D                20200320.0      Stable      RIG_MODEL_NRD535
+  6007  JRC                    NRD-545 DSP             20200320.0      Beta        RIG_MODEL_NRD545
+  8001  Uniden                 BC780xlt                20200621.0      Stable      RIG_MODEL_BC780
+  8002  Uniden                 BC245xlt                20200621.0      Untested    RIG_MODEL_BC245
+  8003  Uniden                 BC895xlt                20200621.0      Untested    RIG_MODEL_BC895
+  8004  Radio Shack            PRO-2052                20200621.0      Untested    RIG_MODEL_PRO2052
+  8006  Uniden                 BC250D                  20200621.0      Untested    RIG_MODEL_BC250
+  8010  Uniden                 BCD-396T                20170808.0      Alpha       RIG_MODEL_BCD396T
+  8011  Uniden                 BCD-996T                20170808.0      Alpha       RIG_MODEL_BCD996T
+  8012  Uniden                 BC898T                  20200621.0      Untested    RIG_MODEL_BC898
+  9002  Drake                  R-8A                    20200319.0      Beta        RIG_MODEL_DKR8A
+  9003  Drake                  R-8B                    20200319.0      Untested    RIG_MODEL_DKR8B
+ 10004  Lowe                   HF-235                  20200112.0      Alpha       RIG_MODEL_HF235
+ 11003  Racal                  RA6790/GM               20200113.0      Untested    RIG_MODEL_RA6790
+ 11005  Racal                  RA3702                  20200114.0      Alpha       RIG_MODEL_RA3702
+ 12004  Watkins-Johnson        WJ-8888                 20040912.0      Untested    RIG_MODEL_WJ8888
+ 14002  Skanti                 TRP8000                 20191208.0      Untested    RIG_MODEL_TRP8000
+ 14004  Skanti                 TRP 8255 S R            20200323.0      Untested    RIG_MODEL_TRP8255
+ 15001  Winradio               WR-1000                 20110822.0      Untested    RIG_MODEL_WR1000
+ 15002  Winradio               WR-1500                 20110822.0      Untested    RIG_MODEL_WR1500
+ 15003  Winradio               WR-1550                 20110822.0      Untested    RIG_MODEL_WR1550
+ 15004  Winradio               WR-3100                 20110822.0      Untested    RIG_MODEL_WR3100
+ 15005  Winradio               WR-3150                 20110822.0      Untested    RIG_MODEL_WR3150
+ 15006  Winradio               WR-3500                 20110822.0      Untested    RIG_MODEL_WR3500
+ 15007  Winradio               WR-3700                 20110822.0      Untested    RIG_MODEL_WR3700
+ 15009  Winradio               WR-G313                 20191224.0      Alpha       RIG_MODEL_G313
+ 16001  Ten-Tec                TT-550                  20190817.0      Stable      RIG_MODEL_TT550
+ 16002  Ten-Tec                TT-538 Jupiter          20191209.0      Stable      RIG_MODEL_TT538
+ 16003  Ten-Tec                RX-320                  20200113.0      Stable      RIG_MODEL_RX320
+ 16004  Ten-Tec                RX-340                  20160409.0      Untested    RIG_MODEL_RX340
+ 16005  Ten-Tec                RX-350                  20191208.0      Untested    RIG_MODEL_RX350
+ 16007  Ten-Tec                TT-516 Argonaut V       20191208.0      Stable      RIG_MODEL_TT516
+ 16008  Ten-Tec                TT-565 Orion            20200324.0      Beta        RIG_MODEL_TT565
+ 16009  Ten-Tec                TT-585 Paragon          20200305.0      Beta        RIG_MODEL_TT585
+ 16011  Ten-Tec                TT-588 Omni VII         20200113.0      Stable      RIG_MODEL_TT588
+ 16012  Ten-Tec                RX-331                  20200323.0      Beta        RIG_MODEL_RX331
+ 16013  Ten-Tec                TT-599 Eagle            20200324.0      Untested    RIG_MODEL_TT599
+ 17001  Alinco                 DX-77                   20200323.0      Beta        RIG_MODEL_DX77
+ 17002  Alinco                 DX-SR8                  20200323.0      Beta        RIG_MODEL_DXSR8
+ 18001  Kachina                505DSP                  20061007.0      Alpha       RIG_MODEL_505DSP
+ 22001  TAPR                   DSP-10                  20061007.0      Alpha       RIG_MODEL_DSP10
+ 23001  Flex-radio             SDR-1000                20200323.0      Untested    RIG_MODEL_SDR1000
+ 23003  DTTS Microwave Society DttSP IPC               20200319.0      Alpha       RIG_MODEL_DTTSP
+ 23004  DTTS Microwave Society DttSP UDP               20200319.0      Alpha       RIG_MODEL_DTTSP_UDP
+ 24001  RFT                    EKD-500                 20031007.0      Alpha       RIG_MODEL_EKD500
+ 25001  Elektor                Elektor 3/04            20200112.0      Stable      RIG_MODEL_ELEKTOR304
+ 25002  SAT-Schneider          DRT1                    20200112.0      Beta        RIG_MODEL_DRT1
+ 25003  Coding Technologies    Digital World Traveller 20200112.0      Untested    RIG_MODEL_DWT
+ 25006  AmQRP                  DDS-60                  20200112.0      Alpha       RIG_MODEL_DDS60
+ 25007  Elektor                Elektor SDR-USB         20200112.0      Stable      RIG_MODEL_ELEKTOR507
+ 25008  mRS                    miniVNA                 20190817.0      Alpha       RIG_MODEL_MINIVNA
+ 25009  SoftRock               Si570 AVR-USB           20200112.0      Beta        RIG_MODEL_SI570AVRUSB
+ 25011  KTH-SDR kit            Si570 PIC-USB           20200112.0      Beta        RIG_MODEL_SI570PICUSB
+ 25012  FiFi                   FiFi-SDR                20200112.0      Beta        RIG_MODEL_FIFISDR
+ 25013  AMSAT-UK               FUNcube Dongle          20200112.0      Stable      RIG_MODEL_FUNCUBEDONGLE
+ 25014  N2ADR                  HiQSDR                  20200323.0      Untested    RIG_MODEL_HIQSDR
+ 25015  Funkamateur            FA-SDR                  20200112.0      Alpha       RIG_MODEL_FASDR
+ 25016  AE9RB                  Si570 Peaberry V1       20200112.0      Beta        RIG_MODEL_SI570PEABERRY1
+ 25017  AE9RB                  Si570 Peaberry V2       20200112.0      Beta        RIG_MODEL_SI570PEABERRY2
+ 25018  AMSAT-UK               FUNcube Dongle Pro+     20200112.0      Stable      RIG_MODEL_FUNCUBEDONGLEPLUS
+ 25019  HobbyPCB               RS-HFIQ                 20191209.0      Beta        RIG_MODEL_RSHFIQ
+ 26001  Video4Linux            SW/FM radio             20120107.0      Beta        RIG_MODEL_V4L
+ 26002  Video4Linux2           SW/FM radio             20191223.0      Alpha       RIG_MODEL_V4L2
+ 27001  Rohde&Schwarz          ESMC                    20090803.0      Alpha       RIG_MODEL_ESMC
+ 27002  Rohde&Schwarz          EB200                   20090803.0      Untested    RIG_MODEL_EB200
+ 27003  Rohde&Schwarz          XK2100                  20180307.0      Beta        RIG_MODEL_XK2100
+ 28001  Philips/Simoco         PRM8060                 20101027.0      Alpha       RIG_MODEL_PRM8060
+ 29001  ADAT www.adat.ch       ADT-200A                20191206.0      Beta        RIG_MODEL_ADT_200A
+ 30001  Icom                   IC-M700PRO              20181007.0      Alpha       RIG_MODEL_IC_M700PRO
+ 30002  Icom                   IC-M802                 20181007.0      Stable      RIG_MODEL_IC_M802
+ 30003  Icom                   IC-M710                 20181007.0      Stable      RIG_MODEL_IC_M710
+ 30004  Icom                   IC-M803                 20181007.0      Stable      RIG_MODEL_IC_M803
+ 31001  Dorji                  DRA818V                 20191209.0      Untested    RIG_MODEL_DORJI_DRA818V
+ 31002  Dorji                  DRA818U                 20191209.0      Untested    RIG_MODEL_DORJI_DRA818U
+ 32001  Barrett                2050                    20181111.0      Beta        RIG_MODEL_BARRETT_2050
+ 32002  Barrett                950                     20181111.0      Beta        RIG_MODEL_BARRETT_950
+ 33001  ELAD                   FDM-DUO                 20200117.0      Untested    RIG_MODEL_ELAD_FDM_DUO
 ```
 
-Models marked with "Untested" means that the backend author only wrote the code based on available documentation but did not have access to the actual radio.
+Models marked with "Untested" means that the backend author only wrote the
+code based on available documentation but did not have access to the actual
+radio.
 
-Models marked with "Alpha" means that work is in progress and more support is likely to be added to the backend.
+Models marked with "Alpha" means that work is in progress and more support is
+likely to be added to the backend.
 
-Models marked "Beta" are generally perfectly usable in most applications but the developer is looking for more testing before declaring it stable.
+Models marked "Beta" are generally perfectly usable in most applications but
+the developer is looking for more testing before declaring it stable.
 
-Models marked as "Stable" are generally feature complete and will only receive minimal updates.
+Models marked as "Stable" are generally feature complete and will only receive
+minimal updates.
 
 ## Model list rig matrix
 
-In addition to the list above, there is also the [rig matrix](http://hamlib.sourceforge.net/sup-info/rigmatrix.html) which shows the status of each model and a grapical table of its capabilities.  This matrix is generated with each Hamlib stable release.  Unfortunately, the list is unsorted at this time.  To find a desired radio model, please use your browser's search function (often bound to Ctrl-F).
+In addition to the list above, there is also the [rig
+matrix](http://hamlib.sourceforge.net/sup-info/rigmatrix.html) which shows the
+status of each model and a grapical table of its capabilities.  This matrix is
+generated with each Hamlib stable release.  Unfortunately, the list is
+unsorted at this time.  To find a desired radio model, please use your
+browser's search function (often bound to `Ctrl-F`).
