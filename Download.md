@@ -1,107 +1,268 @@
 # Hamlib downloads #
-Latest stable release and older releases and Git SCM snapshots.
+
+Latest stable release, older releases and Git SCM daily snapshots.
 
 ## Latest release ##
-With the release of Hamlib 3.0 a new numbering scheme has been adopted.  Essentially, 3.0 can be thought of as Hamlib 1.3.0 with just the leading "1." dropped from the version numbering scheme.  Care has been taken to keep 3.0 binary compatible with the 1.2 releases.  As a result, programs linked to any of the later 1.2.*X* releases should work with 3.0 without recompiling.
 
-### [3.1](https://github.com/Hamlib/Hamlib/tree/3.1) ###
+### [4.1](https://github.com/Hamlib/Hamlib/releases/tag/4.1) ###
+
+#### Release notes ####
+
+Version 4.1 2021-01-31
+ * rigctld and rigs should be more robust for disconnect problems.
+ * Several fixes for Icom and Yaesu rigs.
+ * Nobody should need to use `rig->caps` or `rig->state` anymore.
+    * If you need a variable added please contact us.
+    * Note that `rig->state` abstraction is not implemented yet...no need known
+ * New `rig_get_caps_int` and `rig_get_caps_cptr` functions to replace using
+   `caps->values`.
+ * New `rig_get_function` to replace using `caps->function` pointers.
+ * Fix shared library problem with WSJTX, JTDX, and JS8Call.
+ * New model Barrett 950.
+
+
+## Older stable releases ##
+
+As these versions are still found in many Linux/BSD distributions, their
+information is included.
+
+### [4.0](https://github.com/Hamlib/Hamlib/releases/tag/4.0) ###
+
+#### Release notes ####
+
+**ABI incompatibility with prior releases!** At a minimum client software will
+need to be recompiled.  Client software and end users need to be aware that
+all rig model numbers have changed.  See `rigctl -l` for the complete list.
+
+Version 4.0 2020-12-24
+ * **API/ABI changes, advance ABI to 4 0 0.**
+ * Add `GPIO` and `GPION` options for `DCD`.  Jeroen Vreeken
+ * New backend: ELAD FDM DUO.  Giovanni, HB9EIK.
+ * New `RIG_LEVEL_RFPOWER_METER_WATTS` level
+ * All channel functions now take a vfo argument
+ * New rotator backend: iOptron. Bob, KD8CGH
+ * New model: Icom IC-R8600.  Ekki, DF4OR
+ * New utility: rigctlcom.  Mike, W9MDB
+ * New model: FT847UNI for unidirectional early serial numbers.  Mike, W9MDB
+ * Remove GNU Texinfo files and build system dependency.
+ * Rig model numbers have changed to allow future growth
+ * Fix a lot of static code analysis errors and warnings.  Mike, W9MDB
+ * Rearrange directory structure to put rigs and rotators sources under their
+   own subdirectories.  Mike, W9MDB
+ * `rig_get_channel` changed to add read_only flag.
+ * rigctl(d) `f` command also returns `VFO` now.
+ * caching of vfo, frequency, mode, and ptt speeds up rigctld for all.
+ * caching of kenwood/yaesu "IF" speeds up polling from WSJTX/JTDX.
+ * `rig_get_channel` now has read_only flag but it still needs to be
+   implemented based on rig behavior, so if you use `rig_get_channel` you may
+   get a `RIG_ENIMPL` error to contact us for fixing it.
+ * New rig backend for Elecraft K4.
+ * New rig backend for PowerSDR (Flex and Apache users).
+ * Many fixes and enhancements.  Mike, W9MDB and many contributors
+ * PTT port is no longer shared by default, use `--set-conf=ptt_share=1` to
+   enable
+
+
+### [3.3](https://github.com/Hamlib/Hamlib/releases/tag/3.3) ###
+
+#### Release notes ####
+
+Version 3.3 2018-08-12
+ * New models, R&S xk2100, TRXMAnager, Meade LX200
+ * HTML manual is now generated at `make dist` so users don't need GNU Info
+   tools installed.  TNX Greg, N1DAM for the suggestion.
+ * Handle longer udev generated file names up to 512 characters
+ * Add debug time stamps with new `-Z` option and `--debug-time-stamps`
+   options to rigctl, rotctl, rigctld, and rotctld utilities.
+ * rigctld/rotctld continue working after serial or TCP device disappears.
+ * Updates and fixes to FT-817, K3, IC-7300, AOR 3030, TM-D710, OMNI VII,
+   TH-D72, Flrig, TS-590, piHPSDR, TS-2000, and netrigctl.
+ * Update utility manual pages (section 1) and remove their reference material
+   from the Info manual so it only needs to be update in one file.
+ * Add new general project manual pages (section 7) and edit the Info manual
+   to match.  These should not change much so keeping them in sync should not
+   be too much of a burden.  The Info manual may be removed at some point in
+   the future.
+ * Last planned release of the present API/ABI.  Future releases will require
+   recompilation and relinking by client programs using the C library
+   interface (programs that only use the network daemons should be
+   unaffected).
+
+
+### [3.2](https://github.com/Hamlib/Hamlib/releases/tag/3.2) ###
+
+#### Release notes ####
+
+Version 3.2 2018-03-15
+ * New models, IC-7850/IC-7851 in IC-785x.  Mike, W9MDB
+ * Fix ft991_get_mode, Mike, W9MDB
+ * New model, FT-891.  Mike, W9MDB
+ * New Barrett 2050 backend, Mike, W9MDB
+ * New Flrig backend, Mike, W9MDB
+ * New model, IC-M710, Mike, W9MDB
+ * Build instructions and test script for Python3
+ * Rename `autogen.sh` to `bootstrap` and don't call `configure`
+ * micro-ham support. Christoph, DL1YCF
+ * New rotator, SPID MD-01/02 in ROT2 mode, Norvald Ryeng, LA6YKA
+ * New model, Flex 6400/6600, Mike, W9MDB
+ * New model, IC-7610, Mike, W9MDB
+ * Add support for CM108B PTT, Max Lock
+ * Many other bug fixes and enhancements
+
+
+### [3.1](https://github.com/Hamlib/Hamlib/releases/tag/3.1) ###
 
 #### Release notes ####
 
 Version 3.1 2016-12-31
-* Fix kenwood_set_mode for ts590s and mode CW, RTTY or AM.  Tks Tom, DL1JBE
-* Proper IPV6 and dual stack networking. Bill, G4WJS
-* Add a new command line option '--no-restore-ai' ('-n') to rigctl.  Bill, G4WJS
-* Fix missing PKTUSB mode setting code for FT-817 & FT-897.  Bill, G4WJS
-* New Prosistel rotor backend from IZ7CRX
-* Install daemon man files to man1.  Nate, N0NB
-* Migrate from libusb-0.1 to libusb-1.0.  Stephane, F8CFE
-* Added support for Icom IC-2730.  robinolejnik
-* Added support for the Icom IC-7300. Mike, W9MDB
-* Add send_morse to icom rigs.  Mike, W9MDB
-* added instructions how to compile on OSX. DH1TW
-* New Perseus model.  Stephane, F8CFE
-* Added Lua binding and demo script.  Ervin, HA2OS
-* Added test to support Flex 6300.  Bill, KB4AAA
-* Many bug fixes and feature enhancements to the code base.  See the Git commit log for complete details.
-
-## Older stable releases ##
-As these versions are still found in many Linux distributions, their information is included.
+ * Fix `kenwood_set_mode` for ts590s and mode `CW`, `RTTY` or `AM`.  Tks Tom,
+   DL1JBE
+ * Proper IPV6 and dual stack networking. Bill, G4WJS
+ * Add a new command line option `--no-restore-ai` (`-n`) to rigctl.  Bill,
+   G4WJS
+ * Fix missing `PKTUSB` mode setting code for FT-817 & FT-897.  Bill, G4WJS
+ * New Prosistel rotor backend from IZ7CRX
+ * Install daemon man files to man1.  Nate, N0NB
+ * Migrate from libusb-0.1 to libusb-1.0.  Stephane, F8CFE
+ * Added support for Icom IC-2730.  robinolejnik
+ * Added support for the Icom IC-7300. Mike, W9MDB
+ * Add send_morse to icom rigs.  Mike, W9MDB
+ * added instructions how to compile on OSX. DH1TW
+ * New Perseus model.  Stephane, F8CFE
+ * Added Lua binding and demo script.  Ervin, HA2OS
+ * Added test to support Flex 6300.  Bill, KB4AAA
+ * Many bug fixes and feature enhancements to the code base.  See the Git
+   commit log for complete details.
 
 ### [3.0.1](https://github.com/Hamlib/Hamlib/releases/tag/3.0.1) ###
 
 #### Release notes ####
 
 Version 3.0.1 2016-01-06
-* Fix kenwood_set_mode for ts590s and mode CW, RTTY or AM.  TNX Tom, DL1JBE
-* Increase retries for many Kenwood radios.  Validate Yaesu newcat commands.  TNX Bill, G4WJS
+ * Fix `kenwood_set_mode` for ts590s and mode `CW`, `RTTY` or `AM`.  TNX Tom,
+   DL1JBE
+ * Increase retries for many Kenwood radios.  Validate Yaesu newcat commands.
+   TNX Bill, G4WJS
 
 ### [3.0](https://github.com/Hamlib/Hamlib/releases/tag/3.0) ###
 
+With the release of Hamlib 3.0 a new numbering scheme has been adopted.
+Essentially, 3.0 can be thought of as Hamlib 1.3.0 with just the leading "1."
+dropped from the version numbering scheme.  Care has been taken to keep 3.0
+binary compatible with the 1.2 releases.  As a result, programs linked to any
+of the later 1.2.*X* releases should work with 3.0 without recompiling.
+
+
 #### Release notes ####
 
-Version 3.0 2015-09-20 
+Version 3.0 2015-09-20
 
-* Kill RPC backends and rpc.rigd/rpc.rotd
-* Remove -e|--end-marker option from rigctld and rotctld
-* Build system updates--remove obsolete macros, autogen.sh now runs autoreconf  to invoke Autotools to bootstrap the build system, libltdl is installed into the source tree as a part of the build system bootstrap and is included in the source tarball, ABI version is set to be compatible with the 1.2 series, all Autotools installed files are copied rather than symlinked and put in the build-aux directory, building rigmem and rigmatrix are now user selectable at configure run time, building static libraries are disabled by default. Fixed TCL binding installation, fixed Perl binding build so it is not invoked by 'make dist' and clean up build files. Cleaned up bindings builds to occur in alphabetical order. Use new ax_pkg_swig macro and update ax_python_devel macro. Test for presence of pkg-config before testing for pkg-config use.
-* Implement new RIT/XIT activation/deactivation through rig_get/set_func()
-* IC-PCR1500/2500 default write_delay to 0, IC-746/756, IC-PCR8500 fixes, pcr.c, pcr1500.c: Add DSP support. TNX Paul, KE7ZZ
-* WinRadio G313 updates. TNX Julian Campbel
-* Readline editing and history support added to rigctl interactive mode. Implement options for reading and writing history file.
-* Readline editing and history support added to rotctl interactive mode. Implement options for reading and writing history file.
-* A new manual draft written in Texinfo added. Both GNU Info and single HTML files are built and distributed, requires makeinfo.
-* Android build system support. See android/README.android. Android Makefile fragments are included in source tarballs.
-* Monolithic library, thanks to Remi Chateauneu for the majority of the work! This allows enabling of a single static library so static libs are enabled by default. Removes dependency on libltdl.
-* Fixes to easycomm, TNX Steve AI4QR.
-* Fixes to port handling allowing PTT and CAT on the same port. TNX Bill, G4WJS.
-* New Peaberry models V1 and V2 added to kit backend. TNX ON8VQ and R2AEE.
-* New IC-7100 model. TNX Martin, CT1IQI.
-* Use AC_CHECK_LIB macro to search for libusb rather than rely on pkg-config. Preserve environment variables LIBUSB_CFLAGS and LIBUSB_LIBS as user precious variables. Two features, --with-xml-support and --enable-usrp still rely on pkg-config so only invoke pkg-config when either or both of these features are selected. Only the Winradio g313 model uses libdl so test for it only when Winradio backend is enabled.
-* New IC-M700PRO, IC-M710, IC-M802.
-* New Icom ID-5100 model.
-* New rotor, cnctrk by KI4SBL
-* Many backend fixes and updates from many contributors (see Git log for complete details).
+ * Kill RPC backends and rpc.rigd/rpc.rotd
+ * Remove `-e|--end-marker` option from rigctld and rotctld
+ * Build system updates--remove obsolete macros, `autogen.sh` now runs
+   `autoreconf` to invoke Autotools to bootstrap the build system, `libltdl`
+   is installed into the source tree as a part of the build system bootstrap
+   and is included in the source tarball, ABI version is set to be compatible
+   with the 1.2 series, all Autotools installed files are copied rather than
+   symlinked and put in the build-aux directory, building `rigmem` and
+   `rigmatrix` are now user selectable at configure run time, building static
+   libraries are disabled by default. Fixed TCL binding installation, fixed
+   Perl binding build so it is not invoked by `make dist` and clean up build
+   files. Cleaned up bindings builds to occur in alphabetical order. Use new
+   `ax_pkg_swig` macro and update `ax_python_devel` macro. Test for presence
+   of `pkg-config` before testing for `pkg-config` use.
+ * Implement new RIT/XIT activation/deactivation through `rig_get/set_func()`
+ * IC-PCR1500/2500 default write_delay to 0, IC-746/756, IC-PCR8500 fixes,
+   pcr.c, pcr1500.c: Add DSP support. TNX Paul, KE7ZZ
+ * WinRadio G313 updates. TNX Julian Campbel
+ * Readline editing and history support added to rigctl interactive
+   mode. Implement options for reading and writing history file.
+ * Readline editing and history support added to rotctl interactive
+   mode. Implement options for reading and writing history file.
+ * A new manual draft written in Texinfo added. Both GNU Info and single HTML
+   files are built and distributed, requires makeinfo.
+ * Android build system support. See `android/README.android`. Android
+   Makefile fragments are included in source tarballs.
+ * Monolithic library, thanks to Remi Chateauneu for the majority of the work!
+   This allows enabling of a single static library so static libs are enabled
+   by default. Removes dependency on libltdl.
+ * Fixes to easycomm, TNX Steve AI4QR.
+ * Fixes to port handling allowing PTT and CAT on the same port. TNX Bill, G4WJS.
+ * New Peaberry models V1 and V2 added to kit backend. TNX ON8VQ and R2AEE.
+ * New IC-7100 model. TNX Martin, CT1IQI.
+ * Use `AC_CHECK_LIB` macro to search for libusb rather than rely on
+   pkg-config. Preserve environment variables `LIBUSB_CFLAGS` and
+   `LIBUSB_LIBS` as user precious variables. Two features,
+   `--with-xml-support` and `--enable-usrp` still rely on `pkg-config` so only
+   invoke `pkg-config` when either or both of these features are
+   selected. Only the Winradio g313 model uses `libdl` so test for it only
+   when Winradio backend is enabled.
+ * New IC-M700PRO, IC-M710, IC-M802.
+ * New Icom ID-5100 model.
+ * New rotor, cnctrk by KI4SBL
+ * Many backend fixes and updates from many contributors (see Git log for
+   complete details).
 
 ### [1.2.15.3](https://sourceforge.net/projects/hamlib/files/hamlib/1.2.15.3/) ###
 
 #### Release notes ####
+
 Version 1.2.15.3 2012-11-01
 
-* Fix configure.ac so that rigctld/rotcld work on Win32 platform
-* Add NSIS script to build executable installer on Win32 platform
-* Remove unsupported commands on IC-756 (non-Pro model) from AK6I
-* Fix set_split in netrigctl.c to properly accept the split value. TNX, N2ADR.
-* IC-R8500: Add RIG_LEVEL_AF to has_set_level. TNX John, EI7IG
-* ADAT updates from Frank, DG1SBG, needed for stable operation. 
+ * Fix `configure.ac` so that rigctld/rotcld work on Win32 platform
+ * Add NSIS script to build executable installer on Win32 platform
+ * Remove unsupported commands on IC-756 (non-Pro model) from AK6I
+ * Fix set_split in netrigctl.c to properly accept the split value. TNX,
+   N2ADR.
+ * IC-R8500: Add `RIG_LEVEL_AF` to `has_set_level`. TNX John, EI7IG
+ * ADAT updates from Frank, DG1SBG, needed for stable operation.
 
 ## Prior releases ##
-Any release of Hamlib may be downloaded through the SourceForge.net [Hamlib project files](http://sourceforge.net/project/showfiles.php?group_id=8305) page. 
 
-## Git snapshot ##
-Reserved for the "brave", the snapshot can be unstable, but it usually works, i.e. it should compile but could contain logical errors and incomplete implementations of features (work in progress). The purpose for its daily release is testing. Please do not distribute or base a binary release from it. Also be sure to read the README.betatester file when trying the snapshot for the first time. Reports of success and errors sent to the Hamlib Developer mailing list will be greatly appreciated and encourage improved rig support. The snapshot is updated daily around 1130 hours UTC (1030z during CDT in USA) at which time the previous day's file is deleted and the new one is uploaded. 
+Any release of Hamlib may be downloaded through the SourceForge.net [Hamlib
+project files](http://sourceforge.net/project/showfiles.php?group_id=8305)
+page.
+
+## Git daily snapshots ##
+
+Reserved for the "brave", the snapshot can be unstable, but it usually works,
+i.e. it should compile but could contain logical errors and incomplete
+implementations of features (work in progress).  The purpose for its daily
+release is testing.  Please do not distribute or base a binary release from
+it.  Also be sure to read the README.betatester file when trying the snapshot
+for the first time.  Reports of success and errors sent to the Hamlib
+Developer mailing list will be greatly appreciated and encourage improved rig
+support.  The snapshot is updated daily around 1130 hours UTC (1030z during
+CDT in USA) at which time the previous day's file is deleted and the new one
+is uploaded.
 
 [Git daily snapshot page](http://n0nb.users.sourceforge.net/)
 
-Embedded in the filename are the shorthand Git SHA1 of the latest commit and the date the snapshot was made (if it's more than a couple of days old, please notify us). Also on the page is a link to the Git revision log from Source Forge. Thanks to Kamal, KA6MAL, for the suggestions. 
+Embedded in the filename are the shorthand Git SHA1 of the latest commit and
+the date the snapshot was made (if it's more than a couple of days old, please
+notify us). Also on the page is a link to the Git revision log from Source
+Forge. Thanks to Kamal, KA6MAL, for the suggestions.
 
-Also built and uploaded are daily snapshots built for Windws 32 and 64 bit installations both in a .ZIP archive and a .EXE self extracting installer.  ~~At this time 64 bit snapshots are not built due to Hamlib's use of the older *libusb* for which no Windows 63 bit port is available.  When Hamlib is ported to the newer version of *libusb*, Windows 64 bit builds will become available.~~
+Also built and uploaded are daily snapshots built for MS Windows 32 and 64 bit
+installations both in a .ZIP archive and a .EXE self extracting installer.
 
 ## Links ##
-The following links are representative of the various distributions that package and distribute Hamlib.  It is certainly not an exhaustive list!
 
- * [FreeBSD port page](http://www.freshports.org/comms/hamlib/)
- * [NetBSD package](http://ftp.netbsd.org/pub/pkgsrc/current/pkgsrc/ham/hamlib/README.html), by Berndt VK5ABN
- * [Arch linux package](https://aur.archlinux.org/packages/hamlib/)
- * [openSUSE package](http://download.opensuse.org/repositories/home:/dl8fcl/), by Walter DL8FCL
- * [Debian package tracker](https://tracker.debian.org/pkg/hamlib)
- * [Ubuntu-hams group](https://launchpad.net/~ubuntu-hams)
- * [Fedora Package page](https://admin.fedoraproject.org/pkgdb/package/hamlib/)
- * [SlackBuilds.org (Slackware)](https://slackbuilds.org/repository/14.2/ham/hamlib/)
- * [Hamsoft entry](http://radio.linux.org.au/pkgdetail.phtml?pkgid=243)
- * [Ohloh entry](https://www.openhub.net/p/hamlib)
- * [Gmane entry](http://dir.gmane.org/gmane.linux.hams.hamlib.devel), with mailing-list stats, feeds, etc.
+The following links are representative of the various distributions that
+package and distribute Hamlib.  It is certainly not an exhaustive list!
+
+ * [FreeBSD port page](http://www.freshports.org/comms/hamlib/).
+ * [NetBSD package](http://ftp.netbsd.org/pub/pkgsrc/current/pkgsrc/ham/hamlib/README.html), by Berndt VK5ABN.
+ * [Arch linux package](https://aur.archlinux.org/packages/?O=0&K=hamlib).
+ * [openSUSE package](http://download.opensuse.org/repositories/home:/dl8fcl/), by Walter DL8FCL.
+ * [Debian package tracker](https://tracker.debian.org/pkg/hamlib).
+ * [Ubuntu-hams group](https://launchpad.net/~ubuntu-hams).
+ * [pkgs.org Hamlib Package page](https://pkgs.org/download/hamlib), packages.
+   for various Linux and BSD distributions.
+ * [SlackBuilds.org (Slackware)](https://slackbuilds.org/repository/14.2/ham/hamlib/), 14.2 Stable.
+ * [Black Duck Open Hub](https://www.openhub.net/p/hamlib), interesting statistics about the project.
 
 ### Contacting the Hamlib developers ###
- * [Sourceforge developer/user mailing-list of Hamlib](https://sourceforge.net/p/hamlib/mailman/)
- * The IRC channel is #hamlib on irc.ipv6.freenode.net or irc.freenode.net 
+
+ * [Sourceforge developer/user mailing-list of Hamlib](https://sourceforge.net/p/hamlib/mailman/) (preferred).
+ * The IRC channel is #hamlib on irc.ipv6.freenode.net or irc.freenode.net.
