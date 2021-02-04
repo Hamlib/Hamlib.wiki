@@ -6,6 +6,7 @@
 [Radio Specific Notes](https://github.com/Hamlib/Hamlib/wiki/Radio-Specific-Notes)  
 [Supported Rotators](https://github.com/Hamlib/Hamlib/wiki/Supported-Rotators)  
 [Rotator Specific Notes](https://github.com/Hamlib/Hamlib/wiki/Rotator-Specific-Notes)  
+[Supported Amplifiers](https://github.com/Hamlib/Hamlib/wiki/Supported-Amplifiers)  
 [Applications and Screen Shots](https://github.com/Hamlib/Hamlib/wiki/Applications-and-Screen-Shots)  
 [Network Device Control](https://github.com/Hamlib/Hamlib/wiki/Network-Device-Control)  
 [Credits](https://github.com/Hamlib/Hamlib/wiki/Credits)  
