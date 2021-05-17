@@ -29,5 +29,4 @@ likely to be added to the backend.
 Models marked "Beta" are generally perfectly usable in most applications but
 the developer is looking for more testing before declaring it stable.
 
-Models marked as "Stable" are generally feature complete and will only receive
-minimal updates.
+Models marked as "Stable" are generally known to work with WSJT-X, JTDX, gpredict, RigPi, and PiWeb.
