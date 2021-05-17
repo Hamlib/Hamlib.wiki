@@ -8,9 +8,18 @@ If you would like to see your favorite amplifier supported, please feel free
 to contact us through the [hamlib-developer
 mailing-list](hamlib-developer@lists.sourceforge.net).
 
-## Amplifier list from ampctl
+## Amplifier list from ampctl by release
 
-The amplifier list as of Hamlib 4.1:
+### 4.2
+
+```
+ Amp #  Mfg                    Model                   Version         Status        Macro
+     1  Hamlib                 Dummy                   20200112.0      Stable        AMP_MODEL_DUMMY
+     2  Hamlib                 NET ampctl              20200112.0      Stable        AMP_MODEL_NETAMPCTL
+   201  Elecraft               KPA1500                 20200112.0      Alpha         AMP_MODEL_ELECRAFT_KPA1500
+```
+
+### 4.1
 
 ```
  Amp #  Mfg                    Model                   Version         Status        Macro
