@@ -324,4 +324,4 @@ package and distribute Hamlib.  It is certainly not an exhaustive list!
 ### Contacting the Hamlib developers ###
 
  * [Sourceforge developer/user mailing-list of Hamlib](https://sourceforge.net/p/hamlib/mailman/) (preferred).
- * The IRC channel is #hamlib on irc.ipv6.freenode.net or irc.freenode.net.
+ * The IRC channel is #hamlib on irc.oftc.net.
