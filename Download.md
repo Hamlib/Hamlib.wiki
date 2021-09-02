@@ -8,8 +8,7 @@ Latest stable release, older releases and Git SCM daily snapshots.
 
 #### Release notes ####
 
-Version 4.3
- * 2021-09-01
+Version 4.3 2021-09-01
  * `libusb-1.0.23` or greater is now required or use `--without-libusb`
  * Generating documentation now requires GNU source-highlighter.
  * Added IC-575
