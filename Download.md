@@ -4,6 +4,32 @@ Latest stable release, older releases and Git SCM daily snapshots.
 
 ## Latest release ##
 
+### [4.3](https://github.com/Hamlib/Hamlib/releases/tag/4.3) ###
+
+#### Release notes ####
+
+Version 4.3
+        * 2021-09-01
+        * `libusb-1.0.23` or greater is now required or use `--without-libusb`
+        * Generating documentation now requires GNU source-highlighter.
+        * Added IC-575
+        * Less VFO swapping of newer Icom rigs -- zero swapping in WSJTX and JTDX
+        * Dual rotator control in rotctl `-R` option
+        * Started work on simulators -- very crude right now but usable to debug some things
+        * Overhaul of rig split -- reverse split (VFOA=RX VFOB=TX) should work for rigs capable of it
+          Starting VFO does not matter -- rig will end up on RX VFO
+	  ```
+          S VFOA 1 VFOB
+          S VFOB 1 VFOA
+          S Main 1 Sub
+          S Sub 1 Main
+	  ```
+
+## Older stable releases ##
+
+As these versions are still found in many Linux/BSD distributions, their
+information is included.
+
 ### [4.2](https://github.com/Hamlib/Hamlib/releases/tag/4.2) ###
 
 #### Release notes ####
@@ -63,11 +89,6 @@ Version 4.2 2021-05-17
    API sections have been updated.  The rig (radio) section remains to be
    updated.
 
-
-## Older stable releases ##
-
-As these versions are still found in many Linux/BSD distributions, their
-information is included.
 
 ### [4.1](https://github.com/Hamlib/Hamlib/releases/tag/4.1) ###
 
