@@ -7,9 +7,9 @@ regardless of their native protocol.
 
 #### Page menu
 
- * [4.3](#4.3)
- * [4.2](#4.2)
- * [4.1](#4.1)
+ * [4.3](#43)
+ * [4.2](#42)
+ * [4.1](#41)
 
  * [Model list rig matrix](#model-list-rig-matrix)
 
