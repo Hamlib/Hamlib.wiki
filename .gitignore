@@ -1,2 +1,3 @@
 # .gitignore fo the Hamlib Wiki repository
 *~
+*.swp
