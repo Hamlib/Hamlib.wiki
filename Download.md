@@ -2,11 +2,57 @@
 
 Latest stable release, older releases and Git SCM daily snapshots.
 
+#### Page Menu
+
+ * [Latest Release](#latest-release)
+ * [Older stable releases](#older-stable-releases)
+   - [4.3](#43)
+   - [4.2](#42)
+   - [4.1](#41)
+   - [4.0](#40)
+   - [3.3](#33)
+   - [3.2](#32)
+   - [3.1](#31)
+   - [3.0.1](#301)
+   - [3.0](#30)
+   - [1.2.15.3](#12153)
+ * [Prior releases](#prior-releases)
+ * [Git daily snapshots](#git-daily-snapshots)
+ * [Links](#links)
+ * [Contacting the Hamlib developers](#contacting-the-hamlib-developers)
+
 ## Latest release ##
 
-### [4.3](https://github.com/Hamlib/Hamlib/releases/tag/4.3) ###
+### [4.3.1](https://github.com/Hamlib/Hamlib/releases/tag/4.3.1) ###
 
 #### Release notes ####
+
+Version 4.3.1
+ * 2021-09-14
+ * Bug fix release
+   - Do not do vfo_fixup on satmode rigs
+   - Fix compilation of misc.c with gmtime_r replacement function for mingw
+   - Fix python build.  For some reason casting tp vfo_t in the
+     RIG_VFO_N macro broke the swig parsing
+   - Append the missing information to build hamlib v4.3 for Android NDK
+   - Change set_icom_set_mode_with_data to not change mode unless necessary
+   - Since Icom rigs default to filter 2 if a filter is not selected
+     we will do the same when turning on data mode
+   - Fix segfault in kenwood_set_vfo
+   - scripts: Update example in readme, since 4.0 817 is 1020
+   - Make testlibusb.c compatible with libusb < 1.0.23
+
+     **Note**: On systems with libusb < 1.0.23 a warning will be emmitted
+     but compliation should proceed without error.
+   - Update testlibusb.c warning to "may be" instead of "will be"
+   - Change kenwood to only set VFOA default on 1st rig_open call
+
+## Older stable releases ##
+
+As these versions are still found in many Linux/BSD distributions, their
+information is included.
+
+### [4.3](https://github.com/Hamlib/Hamlib/releases/tag/4.3) ###
 
 Version 4.3 2021-09-01
  * `libusb-1.0.23` or greater is now required or use `--without-libusb`
@@ -23,11 +69,6 @@ Version 4.3 2021-09-01
    S Main 1 Sub
    S Sub 1 Main
    ```
-
-## Older stable releases ##
-
-As these versions are still found in many Linux/BSD distributions, their
-information is included.
 
 ### [4.2](https://github.com/Hamlib/Hamlib/releases/tag/4.2) ###
 
