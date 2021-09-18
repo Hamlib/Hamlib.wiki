@@ -178,7 +178,7 @@ regardless of their native protocol.
   3073  Icom                   IC-7300                 20210828.4      Stable      RIG_MODEL_IC7300
   3074  Microtelecom           Perseus                 20210828.0      Alpha       RIG_MODEL_PERSEUS
   3075  Icom                   IC-785x                 20210828.1      Beta        RIG_MODEL_IC785x
-  3076  Xeigu                  X108G                   20210828.0      Alpha       RIG_MODEL_X108G
+  3076  Xiegu                  X108G                   20210828.0      Alpha       RIG_MODEL_X108G
   3077  Icom                   IC-R6                   20210828.0      Beta        RIG_MODEL_ICR6
   3078  Icom                   IC-7610                 20210828.2      Stable      RIG_MODEL_IC7610
   3079  Icom                   IC-R8600                20210828.0      Alpha       RIG_MODEL_ICR8600
@@ -445,7 +445,7 @@ regardless of their native protocol.
   3073  Icom                   IC-7300                 20210507.4      Stable      RIG_MODEL_IC7300
   3074  Microtelecom           Perseus                 20210507.0      Alpha       RIG_MODEL_PERSEUS
   3075  Icom                   IC-785x                 20210507.1      Beta        RIG_MODEL_IC785x
-  3076  Xeigu                  X108G                   20210507.0      Alpha       RIG_MODEL_X108G
+  3076  Xiegu                  X108G                   20210507.0      Alpha       RIG_MODEL_X108G
   3077  Icom                   IC-R6                   20210507.0      Beta        RIG_MODEL_ICR6
   3078  Icom                   IC-7610                 20210507.2      Stable      RIG_MODEL_IC7610
   3079  Icom                   IC-R8600                20210507.0      Alpha       RIG_MODEL_ICR8600
@@ -710,7 +710,7 @@ regardless of their native protocol.
   3073  Icom                   IC-7300                 20210129.2      Stable      RIG_MODEL_IC7300
   3074  Microtelecom           Perseus                 20210129.0      Alpha       RIG_MODEL_PERSEUS
   3075  Icom                   IC-785x                 20210129.0      Beta        RIG_MODEL_IC785x
-  3076  Xeigu                  X108G                   20210129.0      Alpha       RIG_MODEL_X108G
+  3076  Xiegu                  X108G                   20210129.0      Alpha       RIG_MODEL_X108G
   3077  Icom                   IC-R6                   20210129.0      Beta        RIG_MODEL_ICR6
   3078  Icom                   IC-7610                 20210129.0      Stable      RIG_MODEL_IC7610
   3079  Icom                   IC-R8600                20210129.0      Alpha       RIG_MODEL_ICR8600
