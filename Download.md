@@ -6,6 +6,7 @@ Latest stable release, older releases and Git SCM daily snapshots.
 
  * [Latest Release](#latest-release)
  * [Older stable releases](#older-stable-releases)
+   - [4.3.1](#431)
    - [4.3](#43)
    - [4.2](#42)
    - [4.1](#41)
@@ -23,12 +24,31 @@ Latest stable release, older releases and Git SCM daily snapshots.
 
 ## Latest release ##
 
+### [4.4](https://github.com/Hamlib/Hamlib/releases/tag/4.4) ###
+
+#### Release notes ####
+
+Version 4.4 2021-12-02
+  * Icom rigs now default filter 2 when setting PKTUSB but user can override 
+  * Fix FTDX9000 meter readings
+  * Add Android sensor as a rotator
+  * Added rig_get_vfo to some Icom rigs that have XCHG or 0x25 command capability
+  * Added ability to build hamlib with docker
+  * Added M0NKA mcHF URP rig
+  * Faster serial i/o noticeable on higher baud rates
+  * IC7300/9700/7800/785x set_clock/get_clock routines added -- no auto set yet
+  * Yaesu FT1200/891/991/DX10/DX101/DX101MP set_clock/get_clock routines added
+
+## Older stable releases ##
+
+As these versions are still found in many Linux/BSD distributions, their
+information is included.
+
 ### [4.3.1](https://github.com/Hamlib/Hamlib/releases/tag/4.3.1) ###
 
 #### Release notes ####
 
-Version 4.3.1
- * 2021-09-14
+Version 4.3.1 2021-09-14
  * Bug fix release
    - Do not do vfo_fixup on satmode rigs
    - Fix compilation of misc.c with gmtime_r replacement function for mingw
@@ -47,12 +67,9 @@ Version 4.3.1
    - Update testlibusb.c warning to "may be" instead of "will be"
    - Change kenwood to only set VFOA default on 1st rig_open call
 
-## Older stable releases ##
-
-As these versions are still found in many Linux/BSD distributions, their
-information is included.
-
 ### [4.3](https://github.com/Hamlib/Hamlib/releases/tag/4.3) ###
+
+#### Release notes ####
 
 Version 4.3 2021-09-01
  * `libusb-1.0.23` or greater is now required or use `--without-libusb`
