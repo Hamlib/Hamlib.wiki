@@ -10,6 +10,16 @@ mailing-list](hamlib-developer@lists.sourceforge.net).
 
 ## Amplifier list from ampctl by release
 
+### 4.5
+
+```
+ Amp #  Mfg                    Model                   Version         Status        Macro
+     1  Hamlib                 Dummy                   20200112.0      Stable        AMP_MODEL_DUMMY
+     2  Hamlib                 NET ampctl              20200112.0      Stable        AMP_MODEL_NETAMPCTL
+   201  Elecraft               KPA1500                 20220710.0      Alpha         AMP_MODEL_ELECRAFT_KPA1500
+   301  Gemini                 DX1200/HF-1K            20220710.0      Alpha         AMP_MODEL_GEMINI_DX1200
+```
+
 ### 4.3
 
 ```
