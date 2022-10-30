@@ -7,6 +7,7 @@ regardless of their native protocol.
 
 #### Page menu
 
+ * [4.5](#45)
  * [4.4](#44)
  * [4.3](#43)
  * [4.2](#42)
@@ -15,6 +16,12 @@ regardless of their native protocol.
  * [Model list rig matrix](#model-list-rig-matrix)
 
 ## Model list from rigctl by release
+
+### 4.5
+
+...
+TBD
+...
 
 ### 4.4
 
