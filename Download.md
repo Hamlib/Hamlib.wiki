@@ -5,7 +5,9 @@ Latest stable release, older releases and Git SCM daily snapshots.
 #### Page Menu
 
  * [Latest Release](#latest-release)
+   - [4.5.3](#453)
  * [Older stable releases](#older-stable-releases)
+   - [4.5.2](#452)
    - [4.5.1](#451)
    - [4.5](#45)
    - [4.4](#44)
@@ -27,6 +29,23 @@ Latest stable release, older releases and Git SCM daily snapshots.
 
 ## Latest release ##
 
+### [4.5.3](https://github.com/Hamlib/Hamlib/releases/tag/4.5.3) ###
+
+#### Release notes ####
+
+Version 4.5.3 2022-12-31
+  * Fix `serial.c` for hardware flow control on Linux and MacOSx
+  * Add QRPLabs QCX/QDX rig -- not quite a TS480
+  * Fix QRP QRDX firmware bugs in `IF` message so PTT works now
+  * FTDX5000 will now remember startup front/read settings and restore it
+  * Fix FTDX5000 `write_delay` with microham
+  * Fix `grep` error on MingW build
+
+## Older stable releases ##
+
+As these versions are still found in many Linux/BSD distributions, their
+information is included.
+
 ### [4.5.2](https://github.com/Hamlib/Hamlib/releases/tag/4.5.2) ###
 
 #### Release notes ####
@@ -45,11 +64,6 @@ Version 4.5.2 2022-12-23
   * Add FTDX1200 to rigs that need to ensure PTT is off before changing
     frequency
   * Add `--disable-parallel` configure option for mingw builds on Linux
-
-## Older stable releases ##
-
-As these versions are still found in many Linux/BSD distributions, their
-information is included.
 
 ### [4.5.1](https://github.com/Hamlib/Hamlib/releases/tag/4.5.1) ###
 
