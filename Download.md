@@ -5,8 +5,9 @@ Latest stable release, older releases and Git SCM daily snapshots.
 #### Page Menu
 
  * [Latest Release](#latest-release)
-   - [4.5.3](#453)
+   - [4.5.4](#454)
  * [Older stable releases](#older-stable-releases)
+   - [4.5.3](#453)
    - [4.5.2](#452)
    - [4.5.1](#451)
    - [4.5](#45)
@@ -29,6 +30,32 @@ Latest stable release, older releases and Git SCM daily snapshots.
 
 ## Latest release ##
 
+### [4.5.4](https://github.com/Hamlib/Hamlib/releases/tag/4.5.4) ###
+
+#### Release notes ####
+
+Version 4.5.4 2023-01-10
+  * Fix CM108 ptt setting for non-default usage
+  * Fix power on/off for Icom rigs with `rigctld power_on=0`
+  * Fix `get_powerstat` status return for non-PS kenwood rigs
+  * Fix FT-710, FTDX10, FTDX101D/MP usage on 60M
+  * Fix timing on NRD-535D
+  * Fix AGC levels with rigctld
+  * Fix FTDX3000 EX039 error
+  * Fix Elecraft `power2mW` operation
+  * Fix `rig_power2mW` so it checks all ranges
+  * Allow `rigctld` to start with `autopower_on=0` to avoid startup timeouts
+    when rig is powered off
+  * Fix dummy device to work with grig by disallowing empty `u` call
+  * Fix ID5100 and promote to stable and hopefully ID4100 too
+  * Remove `get_powerstat` from Icom ID-5100,ID-4100,ID-31,ID-51 and fix
+    get/set freq in all
+
+## Older stable releases ##
+
+As these versions are still found in many Linux/BSD distributions, their
+information is included.
+
 ### [4.5.3](https://github.com/Hamlib/Hamlib/releases/tag/4.5.3) ###
 
 #### Release notes ####
@@ -40,11 +67,6 @@ Version 4.5.3 2022-12-31
   * FTDX5000 will now remember startup front/read settings and restore it
   * Fix FTDX5000 `write_delay` with microham
   * Fix `grep` error on MingW build
-
-## Older stable releases ##
-
-As these versions are still found in many Linux/BSD distributions, their
-information is included.
 
 ### [4.5.2](https://github.com/Hamlib/Hamlib/releases/tag/4.5.2) ###
 
