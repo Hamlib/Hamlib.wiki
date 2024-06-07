@@ -5,10 +5,10 @@ HAMLIB-PRIMER
 <BR>[SEE ALSO](https://github.com/Hamlib/Hamlib/wiki/hamlib-primer#SEE%20ALSO)
 <BR>[COLOPHON](https://github.com/Hamlib/Hamlib/wiki/hamlib-primer#COLOPHON)
 
-<BR>NAME
+NAME
 <BR>hamlib-primer - compiling and using the radio and rotator control library
 
-<BR>DESCRIPTION
+DESCRIPTION
 <BR>There are several ways to obtain a working installation of Hamlib. The following sections discuss installing from a package manager, building from source, and installing Hamlib project supplied binaries on Microsoft Windows®
 
 <BR>Installing binary packages on Linux and BSD
