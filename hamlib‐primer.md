@@ -174,7 +174,7 @@ Compiling for Microsoft Windows
 Currently compiling is done on a Debian 10 (Buster) virtual machine using [MinGW](http://www.mingw.org/). README.build-win32 in the scripts directory has details on how this is accomplished.
 
 Pre-compiled binaries for Microsoft Windows
-Pre-compiled binaries for Microsoft Windows 32 and 64 bit architectures (Windows NT and newer) are available for both official releases and daily development snapshots.
+Pre-compiled binaries for Microsoft Windows 32 and 64 bit architectures are available for both official releases and daily development snapshots.
 
 Official releases are available through the [SourceForge.net file download service](http://sourceforge.net/projects/hamlib/files/hamlib/).
 
