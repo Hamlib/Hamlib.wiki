@@ -6,7 +6,7 @@ of the Hamlib utility programs converted to PDF.
 
 These files provide an overview of Hamlib
 
-* [hamlib](http://hamlib.sourceforge.net/html/hamlib.7.html)
+* [hamlib](https://github.com/Hamlib/Hamlib/wiki/Hamlib)
 * [hamlib-primer](http://hamlib.sourceforge.net/html/hamlib-primer.7.html)
 * [hamlib-utilities](http://hamlib.sourceforge.net/html/hamlib-utilities.7.html)
 
