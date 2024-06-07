@@ -1,6 +1,6 @@
 HAMLIB-PRIMER
 <BR>[NAME](https://github.com/Hamlib/Hamlib/wiki/hamlib-primer#NAME)
-<BR>[DESCRIPTION](https://github.com/Hamlib/Hamlib/wiki/hamlib-primer#DESCRIPTION)<BR>
+<BR>[DESCRIPTION](https://github.com/Hamlib/Hamlib/wiki/hamlib-primer#DESCRIPTION)
 <BR>[COPYING](https://github.com/Hamlib/Hamlib/wiki/hamlib-primer#COPYING)
 <BR>[SEE ALSO](https://github.com/Hamlib/Hamlib/wiki/hamlib-primer#SEE%20ALSO)
 <BR>[COLOPHON](https://github.com/Hamlib/Hamlib/wiki/hamlib-primer#COLOPHON)
