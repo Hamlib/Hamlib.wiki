@@ -164,6 +164,12 @@ Version 2.0 Release Notes
 
 ![](https://hamlib.github.io/screen_shots/Radiocorder_main.jpg)
 
+### RigPi
+
+[RigPi](https://rigpi.net/) RigPi Station Server (RSS) is a computer system designed to control your station and facilitate on-the-air activities. RSS introduces a radically new way of station control by using a server model for allowing multiple users and radios to be accommodated simultaneously through standard Internet browsers.  Developed by Howard Nurse W6HN and others.
+
+![RigPi](https://github.com/user-attachments/assets/dfb7f7ce-313f-4169-8df6-0555645ab41b)
+
 ### SDR-Shell
 
 [SDR-Shell](http://people.wallawalla.edu/~Rob.Frohne/SDR/SDR-Shell/) is a GUI for the [DttSP](http://dttsp.sourceforge.net/) Software Defined Radio (SDR). It has been hacked to make SDR-Shell work for IF applications in radios that Hamlib can interface to.
