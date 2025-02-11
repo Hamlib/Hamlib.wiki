@@ -5,8 +5,9 @@ Latest stable release, older releases and Git SCM daily snapshots.
 #### Page Menu
 
  * [Latest Release](#latest-release)
-   - [4.6.1](#461)
+   - [4.6.2](#462)
  * [Older stable releases](#older-stable-releases)
+   - [4.6.1](#461)
    - [4.6](#46)
    - [4.5.5](#455)
    - [4.5.4](#454)
@@ -33,6 +34,21 @@ Latest stable release, older releases and Git SCM daily snapshots.
 
 ## Latest release ##
 
+### [4.6.2](https://github.com/Hamlib/Hamlib/releases/tag/4.6.2) ###
+
+#### Release notes ####
+
+Version 4.6.2 2025-02-09
+  * Add missing levels for IC746/PRO RIG_LEVEL_RFPOWER_METER,RIG_LEVEL_RFPOWER_METER_WATTS,RIG_LEVEL_SWR,RIG_LEVEL_ALC
+  * Fix IC905 for gpredict
+  * Fix potential segfault on QMX
+  * Fix pmr171
+
+## Older stable releases ##
+
+As these versions are still found in many Linux/BSD distributions, their
+information is included.
+
 ### [4.6.1](https://github.com/Hamlib/Hamlib/releases/tag/4.6.1) ###
 
 #### Release notes ####
@@ -47,11 +63,6 @@ Version 4.6.1 2025-01-21
   * Fix TS570 RIG_LEVEL_STRENGTH with cal table
   * Remove get_powerstat from IC785X -- not supported
   * Fix SDRConsole by removing lots of things it does not have
-
-## Older stable releases ##
-
-As these versions are still found in many Linux/BSD distributions, their
-information is included.
 
 ### [4.6](https://github.com/Hamlib/Hamlib/releases/tag/4.6) ###
 
