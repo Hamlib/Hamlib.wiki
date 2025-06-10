@@ -5,8 +5,9 @@ Latest stable release, older releases and Git SCM daily snapshots.
 #### Page Menu
 
  * [Latest Release](#latest-release)
-   - [4.6.2](#462)
+   - [4.6.3](#463)
  * [Older stable releases](#older-stable-releases)
+   - [4.6.2](#462)
    - [4.6.1](#461)
    - [4.6](#46)
    - [4.5.5](#455)
@@ -34,6 +35,37 @@ Latest stable release, older releases and Git SCM daily snapshots.
 
 ## Latest release ##
 
+### [4.6.3](https://github.com/Hamlib/Hamlib/releases/tag/4.6.3) ###
+
+#### Release notes ####
+
+Version 4.6.3 2025-06-10
+  * Release dedicated to the memory of Michael Black, W9MDB (SK).  Mike was a
+    long-time contributor to Hamlib and led development of the project for over
+    five years from 2020 to 2025.  Mike passed away on March 28, 2025 due to
+    complications from ALS (Lou Gehrig's disease).
+
+  * Fix various typos in Doxygen tags.  (TNX Daniele Forsi)
+  * JRC: Removed RIG_FUNC_FAGC from 535D as erroneous, Added RIG_FUNC_NB2
+    functionality to both 535D and 545. (TNX Mark Fine)
+  * Restore IC-7300 spectrum data callback - regression in 4.6 (n3gb)
+  * Add locking to rig_[gs]et_level() - fixes sending CW from tlf (n3gb)
+  * Fix attempt to use memory returned by setlocale() after being freed (TNX Mooneer Salem)
+  * Language bindings configuration and build fixes (TNX Daniele Forsi)
+  * Various build system and compilation fixes (TNX Daniele Forsi)
+  * IC-705 filter selection bandwidth for FM and WFM (TNX Kenji Rikitake)
+  * IC-705 COMP, VD, and ID meter calibration values (TNX Kenji Rikitake)
+  * Fix ACLog thousands separator
+  * Documentation updates, typo fixes, man page fixes (TNX Daniele Forsi)
+  * Drop redundant token lookups and make local functions static (TNX George Baltz)
+  * Fix rigctl showing hamlib_verson when connecting to rigctld
+  * Add rig CODAN 2110
+
+## Older stable releases ##
+
+As these versions are still found in many Linux/BSD distributions, their
+information is included.
+
 ### [4.6.2](https://github.com/Hamlib/Hamlib/releases/tag/4.6.2) ###
 
 #### Release notes ####
@@ -43,11 +75,6 @@ Version 4.6.2 2025-02-09
   * Fix IC905 for gpredict
   * Fix potential segfault on QMX
   * Fix pmr171
-
-## Older stable releases ##
-
-As these versions are still found in many Linux/BSD distributions, their
-information is included.
 
 ### [4.6.1](https://github.com/Hamlib/Hamlib/releases/tag/4.6.1) ###
 
