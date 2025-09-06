@@ -5,8 +5,10 @@ Latest stable release, older releases and Git SCM daily snapshots.
 #### Page Menu
 
  * [Latest Release](#latest-release)
-   - [4.6.3](#463)
+   - [4.6.5](#465)
  * [Older stable releases](#older-stable-releases)
+   - [4.6.4](#464)
+   - [4.6.3](#463)
    - [4.6.2](#462)
    - [4.6.1](#461)
    - [4.6](#46)
@@ -35,6 +37,39 @@ Latest stable release, older releases and Git SCM daily snapshots.
 
 ## Latest release ##
 
+### [4.6.5](https://github.com/Hamlib/Hamlib/releases/tag/4.6.5) ###
+
+#### Release notes ####
+
+Version 4.6.5 2025-09-05
+  * Update Kenwood CW buffer max message size, fix one byte buffer
+    overrun in icom.c.  (TNX George Baltz).
+  * Fix Segmentation Fault in rigs/dummy/netrigctl.c. (TNX Daniele Forsi)
+  * Fix segfault with set_parm KEYERTYPE in rigctl_parse.c. (TNX Daniele
+    Forsi)
+
+## Older stable releases ##
+
+As these versions are still found in many Linux/BSD distributions, their
+information is included.
+
+### [4.6.4](https://github.com/Hamlib/Hamlib/releases/tag/4.6.4) ###
+
+#### Release notes ####
+
+Version 4.6.4 2025-07-18--Hamlib's 25th birthday!!!
+  * Fix handling of unprintable characters in kenwood.c that broke radios
+    such as the TM-D710/TM-V71 that use EOM_TH (\r) as the command terminator.
+    (TNX, Lars Kellogg-Stedman and George Baltz).
+  * Fixed jrc_set_chan. (TNX Mark Fine).
+  * Fix memory leak in rigctl_parse.c and use unique separator character
+    for each rigctld connection--closes GitHub #1748. (TNX George Baltz).
+  * Fix powerstat check for Icom R75 which rejects the command.  (TNX Mark Fine).
+  * Restore TS-590S/SG RIG_LEVEL_RFPOWER_METER, Fix rotctl \dump_caps output
+    (TNX, George Baltz).
+  * Add CW sending capability to Flex SmartSDR.  (TNX Michael Morgan)
+  * Handle spaces correctly for Fles SmartSDR.  (TNX Michael Morgan)
+
 ### [4.6.3](https://github.com/Hamlib/Hamlib/releases/tag/4.6.3) ###
 
 #### Release notes ####
@@ -60,11 +95,6 @@ Version 4.6.3 2025-06-10
   * Drop redundant token lookups and make local functions static (TNX George Baltz)
   * Fix rigctl showing hamlib_verson when connecting to rigctld
   * Add rig CODAN 2110
-
-## Older stable releases ##
-
-As these versions are still found in many Linux/BSD distributions, their
-information is included.
 
 ### [4.6.2](https://github.com/Hamlib/Hamlib/releases/tag/4.6.2) ###
 
