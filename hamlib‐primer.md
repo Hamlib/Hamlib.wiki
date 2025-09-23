@@ -25,7 +25,7 @@ Getting released source
 Getting source snapshots
 <BR>Testing release candidates (RCs) are posted during the period (often a few weeks) before a planned release. Beginning with the 4.0 release, RCs are hosted by the [SourceForge.net Hamlib files](http://sourceforge.net/projects/hamlib/files/hamlib/) Web page. RCs are identifed by having a ~rcX suffix where the X is replace by a numeral for successive release candidates.
 
-Daily snapshots of the development repository are available via the World Wide Web from [Hamlib Git daily snapshots](http://n0nb.users.sourceforge.net/). These are not official releases but are provided for testing new features and bug fixes.
+Daily snapshots of the development repository are available via the World Wide Web from [Hamlib Git daily snapshots](https://hamlib.sourceforge.net/snapshots/). These are not official releases but are provided for testing new features and bug fixes.
 
 The daily development snapshot is made and posted each day by around 1030 UTC. Daily snapshots should compile but sometimes a bug creeps in that prevents compilation. If that should happen, please report it to the [hamlib-developer mailing list](mailto:hamlib-developer@@lists.sourceforge.net).
 
@@ -178,7 +178,7 @@ Pre-compiled binaries for Microsoft Windows 32 and 64 bit architectures are avai
 
 Official releases are available through the [SourceForge.net file download service](http://sourceforge.net/projects/hamlib/files/hamlib/).
 
-Daily development snapshots are available from the [daily snapshots page](http://n0nb.users.sourceforge.net/).
+Daily development snapshots are available from the [daily snapshots page](https://hamlib.sourceforge.net/snapshots/).
 
 Beginning with the Hamlib 1.2.15.3 release a self-extracting installer is available. Among its features are selecting which portions of Hamlib are installed. The PATH environment variable will need to be set manually per the included README.w32-bin or README.w64-bin file.
 

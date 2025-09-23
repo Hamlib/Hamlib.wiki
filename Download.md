@@ -731,7 +731,7 @@ support.  The snapshot is updated daily around 1130 hours UTC (1030z during
 CDT in USA) at which time the previous day's file is deleted and the new one
 is uploaded.
 
-[Git daily snapshot page](http://n0nb.users.sourceforge.net/)
+[Git daily snapshot page](https://hamlib.sourceforge.net/snapshots/)
 
 Embedded in the filename are the shorthand Git SHA1 of the latest commit and
 the date the snapshot was made (if it's more than a couple of days old, please
