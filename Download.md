@@ -718,7 +718,7 @@ Any release of Hamlib may be downloaded through the SourceForge.net [Hamlib
 project files](http://sourceforge.net/project/showfiles.php?group_id=8305)
 page.
 
-## Git daily snapshots ##
+## Daily snapshots of the master and Hamlib-4.7 branches ##
 
 Reserved for the "brave", the snapshot can be unstable, but it usually works,
 i.e. it should compile but could contain logical errors and incomplete
@@ -731,7 +731,7 @@ support.  The snapshot is updated daily around 1130 hours UTC (1030z during
 CDT in USA) at which time the previous day's file is deleted and the new one
 is uploaded.
 
-[Git daily snapshot page](https://hamlib.sourceforge.net/snapshots/)
+[master branch daily snapshot page](https://hamlib.sourceforge.net/snapshots/)
 
 Embedded in the filename are the shorthand Git SHA1 of the latest commit and
 the date the snapshot was made (if it's more than a couple of days old, please
@@ -740,6 +740,15 @@ Forge. Thanks to Kamal, KA6MAL, for the suggestions.
 
 Also built and uploaded are daily snapshots built for MS Windows 32 and 64 bit
 installations both in a .ZIP archive and a .EXE self extracting installer.
+
+Similarly, daily snapshots are being made available for the current Hamlib-4.7
+stable branch.  This is expected to be a long term support branch due to API
+and ABI incompatiblities that will arise between the master branch (the
+forthcoming Hamlib 5.0.0) and this branch.  Snapshots are being made available
+for those who wish to track changes between each stable release and for beta
+testing the stable branch.
+
+[Hamlib-4.7 branch daily snapshot page](https://hamlib.sourceforge.net/snapshots-4.7/)
 
 ## Links ##
 
