@@ -1,7 +1,7 @@
 # Radio Specific Notes
 This section details various notes on radio backends regarding backend or hardware limitations and bugs noted when using the backend to control a given piece of hardware. 
 
-## FT-747
+## Yaesu FT-747
 *From Chris Bryant, G3WIE, regarding the ft747 backend.*
 
 The Hamlib backend for the Yaesu FT-747GX was updated for hamlib 1.2.11.
@@ -33,7 +33,7 @@ If your FT-747GX refuses to work with Hamlib, check/adjust the following:
 5. The status data returned from the FT-747GX in response to an UPDATE command takes nearly 1 second at 4800 baud (the fastest speed allowed). While sending this data, the rig ignores other commands sent to it.
 6. You cannot tune the rig while it is transmitting. 
 
-## FT-890
+## Yaesu FT-890
 
 *From Nate Bargmann, N0NB, author of the ft890 backend.*
 
@@ -52,7 +52,7 @@ This document is organized by Hamlib function calls and documents observed behav
 
 As with most all Yaesu radios the radio must be polled by the application for status updates, i.e. no transceive mode in CAT. 
 
-## FT-920
+## Yaesu FT-920
 
 *From Nate Bargmann, N0NB, author of the ft920 backend.*
 
