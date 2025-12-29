@@ -149,6 +149,10 @@ This document is organized by Hamlib function calls and documents observed behav
 
 As with most all Yaesu radios the radio must be polled by the application for status updates, i.e. no transceive mode in CAT. 
 
+## ICOM IC-7100
+
+Hamlib until version 4.6.2 is compatible with the "older" firmware; since version 4.6.3 it compatible with the "newer" firmware that supports the `0x25/0x26` commands.
+
 ## Ten-Tec Orion (565) and Orion II (566)
 
 The Hamlib backend for the Orion and Orion II were provided in current form in Hamlib release 1.2.10 and later. Some earlier releases had problems with segfaults.
