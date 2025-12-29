@@ -196,7 +196,7 @@ So, it would appear that some udev configuration is required to provide user acc
 
 ## Si570 AVR-USB, aka SoftRock
 
-Pretty much like the Elektor SDR, the Si570 AVR-USB requires special priviledges for regular users to access the USB device under Linux. This is generally taken care of by the libhamlib package of your Linux distribution. Should it be missing, here is an example of a `/etc/udev/rules.d/95-si570avrusb.rules` file.
+Pretty much like the Elektor SDR, the Si570 AVR-USB requires special privileges for regular users to access the USB device under Linux. This is generally taken care of by the libhamlib package of your Linux distribution. Should it be missing, here is an example of a `/etc/udev/rules.d/95-si570avrusb.rules` file.
 
     #
     # VOTI USBasp AVR Programmer

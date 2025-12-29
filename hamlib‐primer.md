@@ -23,7 +23,7 @@ Getting released source
 <BR>Official Hamlib source releases, commonly called tarballs can be found on the [SourceForge.net Hamlib files](http://sourceforge.net/projects/hamlib/files/hamlib/) Web page. The most recent release is listed first.
 
 Getting source snapshots
-<BR>Testing release candidates (RCs) are posted during the period (often a few weeks) before a planned release. Beginning with the 4.0 release, RCs are hosted by the [SourceForge.net Hamlib files](http://sourceforge.net/projects/hamlib/files/hamlib/) Web page. RCs are identifed by having a ~rcX suffix where the X is replace by a numeral for successive release candidates.
+<BR>Testing release candidates (RCs) are posted during the period (often a few weeks) before a planned release. Beginning with the 4.0 release, RCs are hosted by the [SourceForge.net Hamlib files](http://sourceforge.net/projects/hamlib/files/hamlib/) Web page. RCs are identified by having a ~rcX suffix where the X is replace by a numeral for successive release candidates.
 
 Daily snapshots of the development repository are available via the World Wide Web from [Hamlib Git daily snapshots](https://hamlib.sourceforge.net/snapshots/). These are not official releases but are provided for testing new features and bug fixes.
 
@@ -139,7 +139,7 @@ On some distributions a bit of configuration will be needed before ldconfig will
 Bootstrapping from a 'git clone'
 Choosing to build from from a git clone requires a few more development tools (notice a theme here?) as detailed in README.developer. The most critical will be the GNU Autotools (autoconf, automake, libtool, and more) from which the build system consisting of configure, the various Makefile.ins throughout the directory structure, and the final Makefiles are generated.
 
-In the top-level directory is the bootstrap script from which the build system is bootsrapped—the process of generating the Hamlib build system from configure.ac and the various Makefile.ams. At its completion the configure script will be present to configure the build system.
+In the top-level directory is the bootstrap script from which the build system is bootstrapped—the process of generating the Hamlib build system from configure.ac and the various Makefile.ams. At its completion the configure script will be present to configure the build system.
 
 Next configure is run with any needed build options (configure --help is useful) to enable certain features or provide paths for locating needed build dependencies, etc. Environment variables intended for the preprocessor and/or compiler may also be set on the configure command line.
 
@@ -150,7 +150,7 @@ Besides make install, other targets exist when running make. Running make clean 
 
 Note: During development of individual source files, it is not necessary to run make clean each time before make. Simply run make and only the modified file(s) and any objects that depend on them will be recompiled. This speeds up development time considerably.
 
-To remove even the generated Makefiles, run make distclean from the top-level directory. After this target is run, configure will need to be run again to regenerate the Makefiles. This command may not be as useful as the Makefiles do not take up much space, however it can be useful for rebuilding the Makefiles when modifying a Makefile.am or confgure.ac during build system development.
+To remove even the generated Makefiles, run make distclean from the top-level directory. After this target is run, configure will need to be run again to regenerate the Makefiles. This command may not be as useful as the Makefiles do not take up much space, however it can be useful for rebuilding the Makefiles when modifying a Makefile.am or configure.ac during build system development.
 
 Parallel build trees
 One feature of the GNU build system used by Hamlib is that the object files can be kept in a directory structure separate from the source files. While this has no effect on the make targets described above, it does help the developer find files in the source tree! One such way of using parallel builds is described in README.developer.
