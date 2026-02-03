@@ -17,7 +17,7 @@ With the addition of the ctld daemons, applications coded to the Hamlib C/C++ AP
 
 For an application user, setup is easily done by these steps:
 
-*    Start rigctld/rotctld (e.g. 'rigctld -m 229 -r /dev/ttyUSB0 &' Selects rig model K3, using the first USB to serial adapter on the system, and then backgrounding the rigctld process. Baud rate and stop bits use the K3 backend defaults of 38400 and 1, repesctively.)
+*    Start rigctld/rotctld (e.g. 'rigctld -m 229 -r /dev/ttyUSB0 &' Selects rig model K3, using the first USB to serial adapter on the system, and then backgrounding the rigctld process. Baud rate and stop bits use the K3 backend defaults of 38400 and 1, respectively.)
 *    Configure the application to use **Net rigctl** or **NET rotctl**
 *    Enter the hostname:port as the Device
 *    Baud rate and stop bits are set when starting rigctld--they have no effect when set from the application 

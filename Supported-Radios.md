@@ -1711,7 +1711,7 @@ minimal updates.
 ## Model list rig matrix
 
 In addition to the list above, there is also a rig matrix for each release
-which shows the status of each model and a grapical table of its capabilities.
+which shows the status of each model and a graphical table of its capabilities.
 This matrix is generated with each Hamlib stable release.  Though the list is
 sorted by model number, to find a desired radio model, please use your
 browser's search function (often bound to `Ctrl-F`) as the page is huge!
