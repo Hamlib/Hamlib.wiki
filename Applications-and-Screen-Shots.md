@@ -98,11 +98,11 @@ Some of the key functions are:
 *    Super Cluster: An alternative cluster based on online data sent by users to HRDLog.net
 *    MySQL support for large databases and multi operator operations.
 *    CAT support for numerous radios, through HAMLIB.
-*    Cluster integrated with propagation informations by HRDLog.net
+*    Cluster integrated with propagation information by HRDLog.net
 *    ADIF import and ADIF / Excel (csv) / PDF export of log
 *    Integrated with E-QSL, LOTW, ClubLog and HRDLog.net.
 *    Fast and simple forms for help OM’s to write old good paper QSL with ease.
-*    Complete log searching features, Log4Om enables the OM to update offline the QSO with updated informations.
+*    Complete log searching features, Log4Om enables the OM to update offline the QSO with updated information.
 *    Optimized for “paper to electronic” log conversion, with features that drammatically speeds up the speed of inserting QSO (auto-time functions with predefined QSO separations, automatically set timings for fast pile-up management)
 *    Language selectable English and Italian
 *    Complete label print feature

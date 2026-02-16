@@ -1,7 +1,7 @@
 # Radio Specific Notes
 This section details various notes on radio backends regarding backend or hardware limitations and bugs noted when using the backend to control a given piece of hardware. 
 
-## FT-747
+## Yaesu FT-747
 *From Chris Bryant, G3WIE, regarding the ft747 backend.*
 
 The Hamlib backend for the Yaesu FT-747GX was updated for hamlib 1.2.11.
@@ -33,7 +33,7 @@ If your FT-747GX refuses to work with Hamlib, check/adjust the following:
 5. The status data returned from the FT-747GX in response to an UPDATE command takes nearly 1 second at 4800 baud (the fastest speed allowed). While sending this data, the rig ignores other commands sent to it.
 6. You cannot tune the rig while it is transmitting. 
 
-## FT-890
+## Yaesu FT-890
 
 *From Nate Bargmann, N0NB, author of the ft890 backend.*
 
@@ -52,7 +52,7 @@ This document is organized by Hamlib function calls and documents observed behav
 
 As with most all Yaesu radios the radio must be polled by the application for status updates, i.e. no transceive mode in CAT. 
 
-## FT-920
+## Yaesu FT-920
 
 *From Nate Bargmann, N0NB, author of the ft920 backend.*
 
@@ -149,6 +149,10 @@ This document is organized by Hamlib function calls and documents observed behav
 
 As with most all Yaesu radios the radio must be polled by the application for status updates, i.e. no transceive mode in CAT. 
 
+## ICOM IC-7100
+
+Hamlib until version 4.6.2 is compatible with the "older" firmware; since version 4.6.3 it compatible with the "newer" firmware that supports the `0x25/0x26` commands.
+
 ## Ten-Tec Orion (565) and Orion II (566)
 
 The Hamlib backend for the Orion and Orion II were provided in current form in Hamlib release 1.2.10 and later. Some earlier releases had problems with segfaults.
@@ -196,7 +200,7 @@ So, it would appear that some udev configuration is required to provide user acc
 
 ## Si570 AVR-USB, aka SoftRock
 
-Pretty much like the Elektor SDR, the Si570 AVR-USB requires special priviledges for regular users to access the USB device under Linux. This is generally taken care of by the libhamlib package of your Linux distribution. Should it be missing, here is an example of a `/etc/udev/rules.d/95-si570avrusb.rules` file.
+Pretty much like the Elektor SDR, the Si570 AVR-USB requires special privileges for regular users to access the USB device under Linux. This is generally taken care of by the libhamlib package of your Linux distribution. Should it be missing, here is an example of a `/etc/udev/rules.d/95-si570avrusb.rules` file.
 
     #
     # VOTI USBasp AVR Programmer

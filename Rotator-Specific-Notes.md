@@ -60,6 +60,12 @@ The default parameters for minimum and maximum limits for azimuth and elevation 
 #### Hamlib is unable to tell if the ARS-RCI is connected or has power
 The parallel interface for the ARS-RCI is write-only so there is no possibility to directly detect the ARS-RCI is connected or working. It is possible to infer this situation as a rotctl p command will generally return azimuth or elevation values which are at the minimum or maximum limit. A P command will result in a timeout. 
 
+## INDI Rotators
+Since Hamblib 4.6.5 it is possible to use an address other than the default `localhost:5764` for example:
+    rotctl --model 2001 --rot-file example.com:12345
+
+It is also possible to connect to the local domain, eg. with `--rot-file @/tmp/indiserver`
+
 ## RotorEZ
 *From Nate Bargmann, N0NB, regarding the Idiom Press **rotorez** backend.*
 ### Quirks, known bugs, and other notes

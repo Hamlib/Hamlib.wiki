@@ -5,7 +5,7 @@ Here are some of the most common questions compiled from the hamlib mailing list
 
 Hamlib is fundamentally a C language linkable subroutine library, developed primarily using GNU tools on Linux systems. The library aims to provide a "rig-independent" application programming interface (API) that allows programmers to write applications that control transceivers, rotators, and other devices used in Amateur Radio and similar services. (These devices, except for rotators, are called "rigs".)
 
-Hamlib provides bindings for languages other than C, such as C++, Lua, Python (2 and 3), Perl, and TCL. (some limitations may exist) There is an application program, rigctl, which may be used to control a rig from the command line or fron a script. A network daemon version rigctld is also in development and in use by various applications. 
+Hamlib provides bindings for languages other than C, such as C++, Lua, Python (2 and 3), Perl, and TCL. (some limitations may exist) There is an application program, rigctl, which may be used to control a rig from the command line or from a script. A network daemon version rigctld is also in development and in use by various applications.
 
 ## Who is the target user of Hamlib?
 
@@ -133,7 +133,7 @@ to your `configure.ac`. In addition to `HAVE_HAMLIB`, the variables `HAMLIB_LIBS
 
 Eric KA1EEC points out that after building Hamlib and installing with `make install`, you need to run `ldconfig` (as root) to regenerate the dynamic loader cache.
 
-If you have no root priviledge on your system, you can do without it by appending the install library directory to your `LD_LIBRARY_PATH` environment variable. 
+If you have no root privilege on your system, you can do without it by appending the install library directory to your `LD_LIBRARY_PATH` environment variable.
 
 ## The S-meter reading behaves strange. Do I have to live with it?
 
@@ -146,4 +146,4 @@ Be careful, that kind of minor flaw can make your life a hell. I advise you to h
 5.   Repeat from step 2 with S9 and S9+60dB. Actually the more plots, the better, otherwise Hamlib does interpolation.
 6.   Send the table to the [Hamlib Developer mailing list](hamlib-developer@lists.sourceforge.net) and it will be added in the next release of Hamlib. 
 
-**NB:** Be aware, the S-Meter of radios is far from being accurate. For owners with a fully equipped lab, you may want to make the up-mentioned measurements with a good Signal Generator and a set of calibrated attenuators. Greg W8WWV has an [insightful page about S-Meters](http://www.seed-solutions.com/gregordy/Amateur%20Radio/Experimentation/SMeterBlues.htm). 
+**NB:** Be aware, the S-Meter of radios is far from being accurate. For owners with a fully equipped lab, you may want to make the up-mentioned measurements with a good Signal Generator and a set of calibrated attenuators. Greg W8WWV has an [insightful page about S-Meters](http://www.seed-solutions.com/gregordy/Amateur%20Radio/Experimentation/SMeterBlues.htm).
