@@ -5,8 +5,9 @@ Latest stable release, older releases and Git SCM daily snapshots.
 #### Page Menu
 
  * [Latest Release](#latest-release)
-   - [4.6.5](#465)
+   - [4.7.0](#470)
  * [Older stable releases](#older-stable-releases)
+   - [4.6.5](#465)
    - [4.6.4](#464)
    - [4.6.3](#463)
    - [4.6.2](#462)
@@ -37,7 +38,50 @@ Latest stable release, older releases and Git SCM daily snapshots.
 
 ## Latest release ##
 
-### [4.6.5](https://github.com/Hamlib/Hamlib/releases/tag/4.6.5) ###
+### [4.7.0](https://github.com/Hamlib/Hamlib/releases/tag/4.7.0) ###
+
+Version 4.7.0 2026-02-15
+  * Revamp Kenwood voice memory handler - Fixes TS-890S & TS-990S (n3gb)
+  * `libusb` is now detected using the `pkg-config` facility.
+  * Some internal functions change names to avoid conflicts with apps.
+  * POSIX threads are required to build and run Hamlib. Note that it was
+    actually the case for 4.6.x, but now the configuration step will
+    fail instead of the compilation. (n3gb)
+  * Functions `rig_get_conf`, `rot_get_conf`, `amp_get_conf` deprecated;
+    use `*_get_conf2()` instead. Also `rig_set_trn` and `rig_get_trn` deprecated.
+  * Reduce/repair excess output from `cppcheck.sh` - mostly cosmetic changes (WIP)
+    Output from `wc -l cppcheck.log` - 4.6.2: 981  now: 581
+  * Remove dead `getopt` code.  GitHub PR #1709. (TNX Daniele Forsi)
+  * Move rig_cache to separate(calloc) storage. Prepare for other moves.
+    Issue #1420
+  * Many fixes for SWIG binding generation and improved Python support
+    and testing.  (TNX Daniele Forsi).
+  * Fix AGC for IC-R75, fix AGC for all Icom rigs.  (TNX Mark Fine).
+  * Separate PMR-171 and Q900 into new the GUOHETEC backend, add
+    additional support add clean up code.  (TNX FVsonar).
+  * New Drake R8 backend.  (TNX Mark Fine)
+  * New AF6SA WRC rotator backend.  (TNX Michael Morgan)
+  * New Yaesu FTX-1 model support (alpha).  (TNX Jeremy Miller).
+  * Update QRPLabs QMX backend for max serial rate of 230400 bps.  (TNX Mooneer Salem)
+  * Updates to Icom IC-F8101.  (TNX Mitchell Winkle and George Baltz)
+  * New rig model Icom ID-52A/W Plus.  (TNX Martin Andrich)
+  * Fix memory leaks in `rigctld` and `rigctltcp`.  (TNX Geroge Baltz)
+  * Fix Skywatcher backend for firmware that doesn't echo commands.  (TNX Daniel Forsi)
+  * Various manual page updates.  (TNX Daniel Forsi)
+  * Additional Yaesu FTX-1 capabilities.  (TNX KJ5HST)
+  * Refactor repeater offset and ANTIVOX with lookup tables in `newcat.c`. (TNX KJ5HST)
+  * Fix unbounded string usage in `tests/*ctl_parse.c`. May cause crashes or worse.
+    Reported by Vlatko Kosturjak with Marlink Cyber.  (TNX George Baltz for the fix)
+  * Add extended commands for the IC-7300MK2--closes GitHub #1985.  (TNX George Baltz)
+  * Revert updating FLRig model name.  (TNX Peter Sumner & Philip Rose)
+  * Add manual pages for `rigctltcp`, `rigtestlibusb`, `rigtestmcast`, and `rigtestmcastrx`.
+    Pause building `rigfreqwalk` as the code does not align with the required
+    commandline parameters.
+
+## Older stable releases ##
+
+As these versions are still found in many Linux/BSD distributions, their
+information is included.
 
 #### Release notes ####
 
@@ -47,11 +91,6 @@ Version 4.6.5 2025-09-05
   * Fix Segmentation Fault in rigs/dummy/netrigctl.c. (TNX Daniele Forsi)
   * Fix segfault with set_parm KEYERTYPE in rigctl_parse.c. (TNX Daniele
     Forsi)
-
-## Older stable releases ##
-
-As these versions are still found in many Linux/BSD distributions, their
-information is included.
 
 ### [4.6.4](https://github.com/Hamlib/Hamlib/releases/tag/4.6.4) ###
 
