@@ -6,6 +6,19 @@ mailing-list](hamlib-developer@lists.sourceforge.net).
 
 ## Amplifier list from ampctl by release
 
+### 4.7.1
+
+```
+ Amp #  Mfg                    Model                   Version         Status        Macro
+     1  Hamlib                 Dummy                   20240317.0      Stable        AMP_MODEL_DUMMY
+     2  Hamlib                 NET ampctl              20200112.0      Stable        AMP_MODEL_NETAMPCTL
+   201  Elecraft               KPA1500                 20220710.0      Beta          AMP_MODEL_ELECRAFT_KPA1500
+   301  Gemini                 DX1200/HF-1K            20230318.0      Stable        AMP_MODEL_GEMINI_DX1200
+   401  Expert                 1.3K-FA                 20260207.0      Beta          AMP_MODEL_EXPERT_13K_FA
+   402  Expert                 1.5K-FA                 20260207.0      Beta          AMP_MODEL_EXPERT_15K_FA
+   403  Expert                 2K-FA                   20260207.0      Beta          AMP_MODEL_EXPERT_2K_FA
+```
+
 ### 4.6
 
 ```
@@ -25,33 +38,6 @@ mailing-list](hamlib-developer@lists.sourceforge.net).
      2  Hamlib                 NET ampctl              20200112.0      Stable        AMP_MODEL_NETAMPCTL
    201  Elecraft               KPA1500                 20220710.0      Alpha         AMP_MODEL_ELECRAFT_KPA1500
    301  Gemini                 DX1200/HF-1K            20220710.0      Alpha         AMP_MODEL_GEMINI_DX1200
-```
-
-### 4.3
-
-```
- Amp #  Mfg                    Model                   Version         Status        Macro
-     1  Hamlib                 Dummy                   20200112.0      Stable        AMP_MODEL_DUMMY
-     2  Hamlib                 NET ampctl              20200112.0      Stable        AMP_MODEL_NETAMPCTL
-   201  Elecraft               KPA1500                 20200112.0      Alpha         AMP_MODEL_ELECRAFT_KPA1500
-```
-
-### 4.2
-
-```
- Amp #  Mfg                    Model                   Version         Status        Macro
-     1  Hamlib                 Dummy                   20200112.0      Stable        AMP_MODEL_DUMMY
-     2  Hamlib                 NET ampctl              20200112.0      Stable        AMP_MODEL_NETAMPCTL
-   201  Elecraft               KPA1500                 20200112.0      Alpha         AMP_MODEL_ELECRAFT_KPA1500
-```
-
-### 4.1
-
-```
- Amp #  Mfg                    Model                   Version         Status        Macro
-     1  Hamlib                 Dummy                   20200112.0      Stable        AMP_MODEL_DUMMY
-     2  Hamlib                 NET ampctl              20200112.0      Stable        AMP_MODEL_NETAMPCTL
-   201  Elecraft               KPA1500                 20200112.0      Alpha         AMP_MODEL_ELECRAFT_KPA1500
 ```
 
 Models marked with "Untested" means that the backend author only wrote the
