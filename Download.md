@@ -5,8 +5,9 @@ Latest stable release, older releases and Git SCM daily snapshots.
 #### Page Menu
 
  * [Latest Release](#latest-release)
-   - [4.7.0](#470)
+   - [4.7.1](#471)
  * [Older stable releases](#older-stable-releases)
+   - [4.7.0](#470)
    - [4.6.5](#465)
    - [4.6.4](#464)
    - [4.6.3](#463)
@@ -19,24 +20,40 @@ Latest stable release, older releases and Git SCM daily snapshots.
    - [4.5.2](#452)
    - [4.5.1](#451)
    - [4.5](#45)
-   - [4.4](#44)
-   - [4.3.1](#431)
-   - [4.3](#43)
-   - [4.2](#42)
-   - [4.1](#41)
-   - [4.0](#40)
-   - [3.3](#33)
-   - [3.2](#32)
-   - [3.1](#31)
-   - [3.0.1](#301)
-   - [3.0](#30)
-   - [1.2.15.3](#12153)
  * [Prior releases](#prior-releases)
  * [Git daily snapshots](#git-daily-snapshots)
  * [Links](#links)
  * [Contacting the Hamlib developers](#contacting-the-hamlib-developers)
 
 ## Latest release ##
+
+### [4.7.1](https://github.com/Hamlib/Hamlib/releases/tag/4.7.1) ###
+
+Version 4.7.1
+ * 2026-04-15
+ * Fix unknown type compilation errors on Alpine Linux.  (TNX Bradfor Boyle)
+ * Fix rig port timeout.  (TNX Matthias Moelller)
+ * Update ReleaseNotes\*.md.  (TNX George Baltz)
+ * Fix various FTX-1 meter, level and CTCSS table.  (TNX KJ5HST)
+ * Add power off capability to Flrig backend.  (TNX Philip Rose)
+ * Replace strncpy with memcpy to quell GCC 16 warning.  (TNX George Baltz)
+ * Add SWR to supported 'get levels' for K3/K4.  (TNX Tom Crayner (reporter))
+ * Add get_split_vfo to TS-850 backend.  (TNX Elisamuel Resto)
+ * New simplecat backend.  Supports Bunzee Labs DDX.  (TNX Dhiru Kholia)
+ * Fix and generalize clock handling for Icom radios.  (TNX George Baltz)
+ * Fix Yaesu attenuator levels and LVL_KEYSPD reinitialization.  (TNX George Baltz)
+ * Add new rig model Harris PRC-138.  (TNX Antonio Regazzoni)
+ * Various FT-710 fixes, eespecially handling SH format and RX bandwidth.
+   Ensure FT-710 simulator rejects RF command.  (TNX George Baltz)
+ * Fix low power calculation for K3/K3S.  (N0NB)
+ * Fix FTX-1 SH bandwidth command in set/get_mode.  (TNX Terrell Deppe)
+ * Quell initializer overrides prior initialzation clang warning in ftx1.c
+   and fix compiler warning in hd1780.c.  (TNX George Baltz)
+
+## Older stable releases ##
+
+As these versions are still found in many Linux/BSD distributions, their
+information is included.
 
 ### [4.7.0](https://github.com/Hamlib/Hamlib/releases/tag/4.7.0) ###
 
@@ -77,11 +94,6 @@ Version 4.7.0 2026-02-15
   * Add manual pages for `rigctltcp`, `rigtestlibusb`, `rigtestmcast`, and `rigtestmcastrx`.
     Pause building `rigfreqwalk` as the code does not align with the required
     commandline parameters.
-
-## Older stable releases ##
-
-As these versions are still found in many Linux/BSD distributions, their
-information is included.
 
 #### Release notes ####
 
@@ -426,330 +438,6 @@ Version 4.5 2022-10-30
     never worked as intended
   * Deprecated: field `rig_caps.transceive` and `RIG_TRN_*` macros
 
-### [4.4](https://github.com/Hamlib/Hamlib/releases/tag/4.4) ###
-
-#### Release notes ####
-
-Version 4.4 2021-12-02
-  * Icom rigs now default filter 2 when setting PKTUSB but user can override 
-  * Fix FTDX9000 meter readings
-  * Add Android sensor as a rotator
-  * Added rig_get_vfo to some Icom rigs that have XCHG or 0x25 command capability
-  * Added ability to build hamlib with docker
-  * Added M0NKA mcHF URP rig
-  * Faster serial i/o noticeable on higher baud rates
-  * IC7300/9700/7800/785x set_clock/get_clock routines added -- no auto set yet
-  * Yaesu FT1200/891/991/DX10/DX101/DX101MP set_clock/get_clock routines added
-
-### [4.3.1](https://github.com/Hamlib/Hamlib/releases/tag/4.3.1) ###
-
-#### Release notes ####
-
-Version 4.3.1 2021-09-14
- * Bug fix release
-   - Do not do vfo_fixup on satmode rigs
-   - Fix compilation of misc.c with gmtime_r replacement function for mingw
-   - Fix python build.  For some reason casting tp vfo_t in the
-     RIG_VFO_N macro broke the swig parsing
-   - Append the missing information to build hamlib v4.3 for Android NDK
-   - Change set_icom_set_mode_with_data to not change mode unless necessary
-   - Since Icom rigs default to filter 2 if a filter is not selected
-     we will do the same when turning on data mode
-   - Fix segfault in kenwood_set_vfo
-   - scripts: Update example in readme, since 4.0 817 is 1020
-   - Make testlibusb.c compatible with libusb < 1.0.23
-
-     **Note**: On systems with libusb < 1.0.23 a warning will be emitted
-     but compilation should proceed without error.
-   - Update testlibusb.c warning to "may be" instead of "will be"
-   - Change kenwood to only set VFOA default on 1st rig_open call
-
-### [4.3](https://github.com/Hamlib/Hamlib/releases/tag/4.3) ###
-
-#### Release notes ####
-
-Version 4.3 2021-09-01
- * `libusb-1.0.23` or greater is now required or use `--without-libusb`
- * Generating documentation now requires GNU source-highlighter.
- * Added IC-575
- * Less VFO swapping of newer Icom rigs -- zero swapping in WSJTX and JTDX
- * Dual rotator control in rotctl `-R` option
- * Started work on simulators -- very crude right now but usable to debug some things
- * Overhaul of rig split -- reverse split (VFOA=RX VFOB=TX) should work for rigs capable of it
-   Starting VFO does not matter -- rig will end up on RX VFO
-   ```
-   S VFOA 1 VFOB
-   S VFOB 1 VFOA
-   S Main 1 Sub
-   S Sub 1 Main
-   ```
-
-### [4.2](https://github.com/Hamlib/Hamlib/releases/tag/4.2) ###
-
-#### Release notes ####
-
-Version 4.2 2021-05-17
- * New `rig_get_mode_bandwidths` -- returns token set for bandwidths for a given mode:
-     ```
-     Rig command: \get_mode_bandwidths CW
-     Mode=CW
-     Normal=500Hz
-     Narrow=50Hz
-     Wide=2400Hz
-     ```
- * New `rig_get_info`  -- returns token set for all vfos where order does not matter
-   This is a string return to allow for easy future expansion without changing the API
-   New tokens may be introduced and can be skipped if not used by clients:
-     ```
-     Rig command: \get_rig_info
-     VFO=Main Freq=145000000 Mode=None Width=0 RX=1 TX=1
-     VFO=VFOB Freq=145000000 Mode=FM Width=15000 RX=0 TX=0
-     Split=0 SatMode=0
-     Rig=Dummy
-     App=Hamlib
-     Version=20210429
-     CRC=0xf49f4708
-     ```
- * New `rig_get_vfo_info`:
-     ```
-     Rig command: \get_vfo_info VFOA
-     Freq: 145000000
-     Mode: None
-     Width: 0
-     Split: 0
-     SatMode: 0
-     ```
- * `FILPATHLEN` has changed to `HAMLIB_FILPATHLEN`.
-
- * USRP lib and gnuradio are deprecated and will be removed in 5.0
- * Added Radan rotator
- * Added Malachite SDR
- * Major rework for PRM80
- * Add `twiddle_timeout` and `twiddle_rit` `--set-conf` options:
-     ```
-     rigctld --set-conf=twiddle_timeout=5,twiddle_rit=1
-     ```
-     * This will set the twiddle timeout to 5 seconds and turn on `twiddle_rit`.
-     * For twiddle timeout VFOB will not be polled for 5 seconds after VFO twiddling
-       is detected.
- * `rigctld --twiddle` is deprecated and will be removed in 5.0 along with
-   `get_twiddle` and `set_twiddle`.
- * Rework [Doxygen](https://www.doxygen.nl/index.html) manual including
-   default layout for Doxygen 1.9.1.  So far the
-   [amplifier](http://hamlib.sourceforge.net/manuals/4.2/group__amplifier.html),
-   [rotator](http://hamlib.sourceforge.net/manuals/4.2/group__rotator.html),
-   and
-   [utilities](http://hamlib.sourceforge.net/manuals/4.2/group__utilities.html)
-   API sections have been updated.  The rig (radio) section remains to be
-   updated.
-
-
-### [4.1](https://github.com/Hamlib/Hamlib/releases/tag/4.1) ###
-
-#### Release notes ####
-
-Version 4.1 2021-01-31
- * rigctld and rigs should be more robust for disconnect problems.
- * Several fixes for Icom and Yaesu rigs.
- * Nobody should need to use `rig->caps` or `rig->state` anymore.
-    * If you need a variable added please contact us.
-    * Note that `rig->state` abstraction is not implemented yet...no need known
- * New `rig_get_caps_int` and `rig_get_caps_cptr` functions to replace using
-   `caps->values`.
- * New `rig_get_function` to replace using `caps->function` pointers.
- * Fix shared library problem with WSJTX, JTDX, and JS8Call.
- * New model Barrett 950.
-
-### [4.0](https://github.com/Hamlib/Hamlib/releases/tag/4.0) ###
-
-#### Release notes ####
-
-**ABI incompatibility with prior releases!** At a minimum client software will
-need to be recompiled.  Client software and end users need to be aware that
-all rig model numbers have changed.  See `rigctl -l` for the complete list.
-
-Version 4.0 2020-12-24
- * **API/ABI changes, advance ABI to 4 0 0.**
- * Add `GPIO` and `GPION` options for `DCD`.  Jeroen Vreeken
- * New backend: ELAD FDM DUO.  Giovanni, HB9EIK.
- * New `RIG_LEVEL_RFPOWER_METER_WATTS` level
- * All channel functions now take a vfo argument
- * New rotator backend: iOptron. Bob, KD8CGH
- * New model: Icom IC-R8600.  Ekki, DF4OR
- * New utility: rigctlcom.  Mike, W9MDB
- * New model: FT847UNI for unidirectional early serial numbers.  Mike, W9MDB
- * Remove GNU Texinfo files and build system dependency.
- * Rig model numbers have changed to allow future growth
- * Fix a lot of static code analysis errors and warnings.  Mike, W9MDB
- * Rearrange directory structure to put rigs and rotators sources under their
-   own subdirectories.  Mike, W9MDB
- * `rig_get_channel` changed to add read_only flag.
- * rigctl(d) `f` command also returns `VFO` now.
- * caching of vfo, frequency, mode, and ptt speeds up rigctld for all.
- * caching of kenwood/yaesu "IF" speeds up polling from WSJTX/JTDX.
- * `rig_get_channel` now has read_only flag but it still needs to be
-   implemented based on rig behavior, so if you use `rig_get_channel` you may
-   get a `RIG_ENIMPL` error to contact us for fixing it.
- * New rig backend for Elecraft K4.
- * New rig backend for PowerSDR (Flex and Apache users).
- * Many fixes and enhancements.  Mike, W9MDB and many contributors
- * PTT port is no longer shared by default, use `--set-conf=ptt_share=1` to
-   enable
-
-
-### [3.3](https://github.com/Hamlib/Hamlib/releases/tag/3.3) ###
-
-#### Release notes ####
-
-Version 3.3 2018-08-12
- * New models, R&S xk2100, TRXMAnager, Meade LX200
- * HTML manual is now generated at `make dist` so users don't need GNU Info
-   tools installed.  TNX Greg, N1DAM for the suggestion.
- * Handle longer udev generated file names up to 512 characters
- * Add debug time stamps with new `-Z` option and `--debug-time-stamps`
-   options to rigctl, rotctl, rigctld, and rotctld utilities.
- * rigctld/rotctld continue working after serial or TCP device disappears.
- * Updates and fixes to FT-817, K3, IC-7300, AOR 3030, TM-D710, OMNI VII,
-   TH-D72, Flrig, TS-590, piHPSDR, TS-2000, and netrigctl.
- * Update utility manual pages (section 1) and remove their reference material
-   from the Info manual so it only needs to be update in one file.
- * Add new general project manual pages (section 7) and edit the Info manual
-   to match.  These should not change much so keeping them in sync should not
-   be too much of a burden.  The Info manual may be removed at some point in
-   the future.
- * Last planned release of the present API/ABI.  Future releases will require
-   recompilation and relinking by client programs using the C library
-   interface (programs that only use the network daemons should be
-   unaffected).
-
-
-### [3.2](https://github.com/Hamlib/Hamlib/releases/tag/3.2) ###
-
-#### Release notes ####
-
-Version 3.2 2018-03-15
- * New models, IC-7850/IC-7851 in IC-785x.  Mike, W9MDB
- * Fix ft991_get_mode, Mike, W9MDB
- * New model, FT-891.  Mike, W9MDB
- * New Barrett 2050 backend, Mike, W9MDB
- * New Flrig backend, Mike, W9MDB
- * New model, IC-M710, Mike, W9MDB
- * Build instructions and test script for Python3
- * Rename `autogen.sh` to `bootstrap` and don't call `configure`
- * micro-ham support. Christoph, DL1YCF
- * New rotator, SPID MD-01/02 in ROT2 mode, Norvald Ryeng, LA6YKA
- * New model, Flex 6400/6600, Mike, W9MDB
- * New model, IC-7610, Mike, W9MDB
- * Add support for CM108B PTT, Max Lock
- * Many other bug fixes and enhancements
-
-
-### [3.1](https://github.com/Hamlib/Hamlib/releases/tag/3.1) ###
-
-#### Release notes ####
-
-Version 3.1 2016-12-31
- * Fix `kenwood_set_mode` for ts590s and mode `CW`, `RTTY` or `AM`.  Tks Tom,
-   DL1JBE
- * Proper IPV6 and dual stack networking. Bill, G4WJS
- * Add a new command line option `--no-restore-ai` (`-n`) to rigctl.  Bill,
-   G4WJS
- * Fix missing `PKTUSB` mode setting code for FT-817 & FT-897.  Bill, G4WJS
- * New Prosistel rotor backend from IZ7CRX
- * Install daemon man files to man1.  Nate, N0NB
- * Migrate from libusb-0.1 to libusb-1.0.  Stephane, F8CFE
- * Added support for Icom IC-2730.  robinolejnik
- * Added support for the Icom IC-7300. Mike, W9MDB
- * Add send_morse to icom rigs.  Mike, W9MDB
- * added instructions how to compile on OSX. DH1TW
- * New Perseus model.  Stephane, F8CFE
- * Added Lua binding and demo script.  Ervin, HA2OS
- * Added test to support Flex 6300.  Bill, KB4AAA
- * Many bug fixes and feature enhancements to the code base.  See the Git
-   commit log for complete details.
-
-### [3.0.1](https://github.com/Hamlib/Hamlib/releases/tag/3.0.1) ###
-
-#### Release notes ####
-
-Version 3.0.1 2016-01-06
- * Fix `kenwood_set_mode` for ts590s and mode `CW`, `RTTY` or `AM`.  TNX Tom,
-   DL1JBE
- * Increase retries for many Kenwood radios.  Validate Yaesu newcat commands.
-   TNX Bill, G4WJS
-
-### [3.0](https://github.com/Hamlib/Hamlib/releases/tag/3.0) ###
-
-With the release of Hamlib 3.0 a new numbering scheme has been adopted.
-Essentially, 3.0 can be thought of as Hamlib 1.3.0 with just the leading "1."
-dropped from the version numbering scheme.  Care has been taken to keep 3.0
-binary compatible with the 1.2 releases.  As a result, programs linked to any
-of the later 1.2.*X* releases should work with 3.0 without recompiling.
-
-
-#### Release notes ####
-
-Version 3.0 2015-09-20
-
- * Kill RPC backends and rpc.rigd/rpc.rotd
- * Remove `-e|--end-marker` option from rigctld and rotctld
- * Build system updates--remove obsolete macros, `autogen.sh` now runs
-   `autoreconf` to invoke Autotools to bootstrap the build system, `libltdl`
-   is installed into the source tree as a part of the build system bootstrap
-   and is included in the source tarball, ABI version is set to be compatible
-   with the 1.2 series, all Autotools installed files are copied rather than
-   symlinked and put in the build-aux directory, building `rigmem` and
-   `rigmatrix` are now user selectable at configure run time, building static
-   libraries are disabled by default. Fixed TCL binding installation, fixed
-   Perl binding build so it is not invoked by `make dist` and clean up build
-   files. Cleaned up bindings builds to occur in alphabetical order. Use new
-   `ax_pkg_swig` macro and update `ax_python_devel` macro. Test for presence
-   of `pkg-config` before testing for `pkg-config` use.
- * Implement new RIT/XIT activation/deactivation through `rig_get/set_func()`
- * IC-PCR1500/2500 default write_delay to 0, IC-746/756, IC-PCR8500 fixes,
-   pcr.c, pcr1500.c: Add DSP support. TNX Paul, KE7ZZ
- * WinRadio G313 updates. TNX Julian Campbel
- * Readline editing and history support added to rigctl interactive
-   mode. Implement options for reading and writing history file.
- * Readline editing and history support added to rotctl interactive
-   mode. Implement options for reading and writing history file.
- * A new manual draft written in Texinfo added. Both GNU Info and single HTML
-   files are built and distributed, requires makeinfo.
- * Android build system support. See `android/README.android`. Android
-   Makefile fragments are included in source tarballs.
- * Monolithic library, thanks to Remi Chateauneu for the majority of the work!
-   This allows enabling of a single static library so static libs are enabled
-   by default. Removes dependency on libltdl.
- * Fixes to easycomm, TNX Steve AI4QR.
- * Fixes to port handling allowing PTT and CAT on the same port. TNX Bill, G4WJS.
- * New Peaberry models V1 and V2 added to kit backend. TNX ON8VQ and R2AEE.
- * New IC-7100 model. TNX Martin, CT1IQI.
- * Use `AC_CHECK_LIB` macro to search for libusb rather than rely on
-   pkg-config. Preserve environment variables `LIBUSB_CFLAGS` and
-   `LIBUSB_LIBS` as user precious variables. Two features,
-   `--with-xml-support` and `--enable-usrp` still rely on `pkg-config` so only
-   invoke `pkg-config` when either or both of these features are
-   selected. Only the Winradio g313 model uses `libdl` so test for it only
-   when Winradio backend is enabled.
- * New IC-M700PRO, IC-M710, IC-M802.
- * New Icom ID-5100 model.
- * New rotor, cnctrk by KI4SBL
- * Many backend fixes and updates from many contributors (see Git log for
-   complete details).
-
-### [1.2.15.3](https://sourceforge.net/projects/hamlib/files/hamlib/1.2.15.3/) ###
-
-#### Release notes ####
-
-Version 1.2.15.3 2012-11-01
-
- * Fix `configure.ac` so that rigctld/rotcld work on Win32 platform
- * Add NSIS script to build executable installer on Win32 platform
- * Remove unsupported commands on IC-756 (non-Pro model) from AK6I
- * Fix set_split in netrigctl.c to properly accept the split value. TNX,
-   N2ADR.
- * IC-R8500: Add `RIG_LEVEL_AF` to `has_set_level`. TNX John, EI7IG
- * ADAT updates from Frank, DG1SBG, needed for stable operation.
 
 ## Prior releases ##
 
