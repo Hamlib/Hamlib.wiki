@@ -17,7 +17,7 @@ The TCP daemons allow connections from multiple applications simultaneously. For
 |-------- | -----| -----
 | rigctld | 4532 | It is advisable to use even numbered ports for rigctld, e.g. 4532, 4534, 4536, etc.
 | rotctld | 4533 | It is advisable to use odd numbered ports for rotctld, e.g. 4533, 4535, 4537, etc.
-| ampctld | 4529 | It is advisable to use DESCENDING odd numbered ports for ampctld, e.g. 4529, 4527, 4525, etc.
+| ampctld | 4531 | It is advisable to use DESCENDING odd numbered ports for ampctld, e.g. 4529, 4527, 4525, etc.
 
 
 
