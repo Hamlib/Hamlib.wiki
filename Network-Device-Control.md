@@ -11,6 +11,16 @@ There are PDF files of each utility available for ease of viewing and printing.
 
 The TCP daemons allow connections from multiple applications simultaneously. For example, here at N0NB I am using Fldigi and CQRlog with **rigctld**. 
 
+#### Default TCP ports
+
+| Daemon  | Port | Notes
+|-------- | -----| -----
+| rigctld | 4532 | It is advisable to use even numbered ports for rigctld, e.g. 4532, 4534, 4536, etc.
+| rotctld | 4533 | It is advisable to use odd numbered ports for rotctld, e.g. 4533, 4535, 4537, etc.
+| ampctld | 4529 | It is advisable to use DESCENDING odd numbered ports for ampctld, e.g. 4529, 4527, 4525, etc.
+
+
+
 ### C/C++ API application support
 
 With the addition of the ctld daemons, applications coded to the Hamlib C/C++ API are not prevented from accessing the ctld daemons. Incorporated into the list of rig and rotor backends are **NET rigctl**, **NET rotctl**, and **NET ampctl**, rig/rot/amp model 2 respectively.
