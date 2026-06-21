@@ -5,8 +5,9 @@ Latest stable release, older releases and Git SCM daily snapshots.
 #### Page Menu
 
  * [Latest Release](#latest-release)
-   - [4.7.1](#471)
+   - [4.7.2](#472)
  * [Older stable releases](#older-stable-releases)
+   - [4.7.1](#471)
    - [4.7.0](#470)
    - [4.6.5](#465)
    - [4.6.4](#464)
@@ -26,6 +27,44 @@ Latest stable release, older releases and Git SCM daily snapshots.
  * [Contacting the Hamlib developers](#contacting-the-hamlib-developers)
 
 ## Latest release ##
+
+### [4.7.2](https://github.com/Hamlib/Hamlib/releases/tag/4.7.2) ###
+
+Version 4.7.2
+ * 2026-06-21
+ * FTX-1: Rewrite set_channel using VFO-B + BM workaround, also fix
+   the get_channel side, auto-exit Memory mode before VFO-state
+   setters, and MC cursor targeting in ftx1_set_channel.  GitHub
+   PR # 2035.  (TNX Terrell Deppe)
+ * IC-7600/IC-7610: Update clock routines; fix IC-7610 clock commands.
+   GitHub PR #2040 (TNX George Baltz)
+ * Icom: Add CWR to modes eligible for DSP filtering.  GitHub PR #2041.
+   (TNX George Baltz)
+ * Kenwood: New model Hamgeek uSGX.  GitHub PR #2043  (TNX Leo Pizzolante)
+ * Skywatcher: Now initialize motors on rot_open.  GitHub PR #2046
+   (TNX Mario Haustein)
+ * C23:  Fix errors when compiling with C23 support.  GitHub PR #2048
+   (TNX George Baltz)
+ * DX-SR8:  Fix serial configuration, timing, and control bugs.  GitHub
+   PR #2052  (TNX Jeff Sheldon)
+ * FT-710:  Fix FT-710 VFO swap after cross-band tune.  GiHub PR #2063
+   (TNX Mike Del Tito)
+ * Android:  Replace legacy Android build with NDK SDK in the GNU build
+   system.  GitHub PR #2061 (TNX William Goodspeed)
+ * src/settings.c: Directly open the file descriptor from mkstemp.  GitHub
+   PR #2067.  (TNX Kai Pastor)
+ * IC-705:  Fix power2mW for Icom IC-705 on PKT* modes.  GitHub PR
+   #2069.  (TNX Daniele Forsi, Brian Coxi (reporter))
+ * X6100: Fix power2mW for Xiegu X6100,  GitHub PR #2070.  (TNX Johannes
+   Schwab)
+ * rigctld:  Fix send_raw stack out-of-bounds write and uninitialized memory;
+   CVE-2026-54634/GitHub GHSA-gpcq-c37x-pr4.  (TNX George Baltz)
+ * rigctld:  Fix stack/heap overflow primitive in read_string_generic +
+   auth bypass in rigctld + weak password handling; GitHub GHSA-f72v-7gmh-m9mj.
+   (TNX George Baltz)
+ * X6100:  Adjust X6100 S-meter Look Up Table.  GitHub PR $2074.  (TNX Nannk)
+
+## Older stable releases ##
 
 ### [4.7.1](https://github.com/Hamlib/Hamlib/releases/tag/4.7.1) ###
 
@@ -49,8 +88,6 @@ Version 4.7.1
  * Fix FTX-1 SH bandwidth command in set/get_mode.  (TNX Terrell Deppe)
  * Quell initializer overrides prior initialzation clang warning in ftx1.c
    and fix compiler warning in hd1780.c.  (TNX George Baltz)
-
-## Older stable releases ##
 
 As these versions are still found in many Linux/BSD distributions, their
 information is included.
