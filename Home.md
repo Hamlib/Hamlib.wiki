@@ -40,8 +40,8 @@ capability. Please contact the CHIRP project for support of such rigs.
 
 English speakers seem to have two alternate pronunciations for our project:
 
-* Hamlib (Ham - lib, long "i", as in library.) IPA style: /'ham læb/
-* Hamlib (Ham - lib, short "i", as in liberty.) IPA style: /'ham lɪb/
+* Hamlib (Ham - lib, long "i", as in library.) IPA style: /ˈhæm.laɪb/
+* Hamlib (Ham - lib, short "i", as in liberty.) IPA style: /ˈhæm.lɪb/
 
 Then again, we have people who say Linux "L-eye-nux" and those who say "L-in-nux"...
 
