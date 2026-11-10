@@ -507,7 +507,7 @@ installations both in a .ZIP archive and a .EXE self extracting installer.
 
 Similarly, daily snapshots are being made available for the current Hamlib-4.7
 stable branch.  This is expected to be a long term support branch due to API
-and ABI incompatiblities that will arise between the master branch (the
+and ABI incompatibilities that will arise between the master branch (the
 forthcoming Hamlib 5.0.0) and this branch.  Snapshots are being made available
 for those who wish to track changes between each stable release and for beta
 testing the stable branch.
