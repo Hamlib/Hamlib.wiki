@@ -61,6 +61,18 @@ Norvald Ryeng (LA6YKA) and Thomas Ingebretsen (LA9ERA) wrote a first patch for p
 
 ![](https://hamlib.github.io/screen_shots/Gsat.png)
 
+### gtty
+
+[gtty](https://github.com/gjyoung1974/gtty) is a GTK4/libadwaita RTTY terminal with a modern contest-style feature set. It builds and runs natively on Linux and on macOS (Apple silicon and Intel).
+
+It runs 4 decoder engines in parallel on the same audio, each with its own RX pane, feeding a "best guess pane" whose contents is what external software like GridTracker will see.
+
+It has a skimmer list that contains every RTTY signal decoded in the passband shown in the waterfall.
+
+It can transmit AFSK audio, true FSK via a serial UART, FSK via DTR/RTS bit-banging, or the rig's own CAT text keyer.
+
+![Window of rtty](https://github.com/gjyoung1974/GTTY/blob/main/docs/screenshot.png)
+
 ### HamFax
 
 Starting from version 0.7, [HamFax](http://hamfax.sourceforge.net/), a QT/X11 application for sending and receiving facsimiles in amateur radio, is able to make use of Hamlib for triggering the transceiver when transmitting.
