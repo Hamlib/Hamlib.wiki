@@ -71,7 +71,7 @@ It has a skimmer list that contains every RTTY signal decoded in the passband sh
 
 It can transmit AFSK audio, true FSK via a serial UART, FSK via DTR/RTS bit-banging, or the rig's own CAT text keyer.
 
-![Window of rtty](https://github.com/gjyoung1974/GTTY/blob/main/docs/screenshot.png)
+![](https://hamlib.github.io/screen_shots/gtty.png)
 
 ### HamFax
 
