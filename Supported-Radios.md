@@ -17,7 +17,22 @@ regardless of their native protocol.
 
 ## Model list from rigctl by release
 
+Models marked with "Untested" means that the backend author only wrote the
+code based on available documentation but did not have access to the actual
+radio.
+
+Models marked with "Alpha" means that work is in progress and more support is
+likely to be added to the backend.
+
+Models marked "Beta" are generally perfectly usable in most applications but
+the developer is looking for more testing before declaring it stable.
+
+Models marked as "Stable" are generally feature complete and will only receive
+minimal updates.
+
 ## 4.7.2
+<details open>
+
 ```
  Rig #  Mfg                    Model                   Version         Status      Macro
      1  Hamlib                 Dummy                   20240709.0      Stable      RIG_MODEL_DUMMY
@@ -343,8 +358,11 @@ regardless of their native protocol.
  41001  Bunzee Labs            Simple CAT              20260322.3      Stable      RIG_MODEL_SIMPLECAT
  42001  Harris                 PRC-138                 1.0.6           Alpha       RIG_MODEL_PRC138
 ```
+</details>
 
 ## 4.7.1
+<details>
+
 ```
  Rig #  Mfg                    Model                   Version         Status      Macro
      1  Hamlib                 Dummy                   20240709.0      Stable      RIG_MODEL_DUMMY
@@ -669,8 +687,10 @@ regardless of their native protocol.
  41001  Bunzee Labs            Simple CAT              20260322.3      Stable      RIG_MODEL_SIMPLECAT
  42001  Harris                 PRC-138                 1.0.6           Alpha       RIG_MODEL_PRC138
 ```
+</details>
 
 ## 4.7.0
+<details>
 
 ```
  Rig #  Mfg                    Model                   Version         Status      Macro
@@ -994,8 +1014,10 @@ regardless of their native protocol.
  40001  GUOHETEC               PMR-171                 20250611.0      Stable      RIG_MODEL_PMR171
  40002  GUOHETEC               Q900                    20250611.0      Stable      RIG_MODEL_Q900
 ```
+</details>
 
 ### 4.6
+<details>
 
 ```
  Rig #  Mfg                    Model                   Version         Status      Macro
@@ -1313,8 +1335,10 @@ regardless of their native protocol.
  38001  Micom                  Micom 2/3               20240504.0      Alpha       RIG_MODEL_MICOM2
  39001  Commradio              CTX-10                  20240809.0      Stable      RIG_MODEL_CTX10
 ```
+</details>
 
 ### 4.5
+<details>
 
 ```
  Rig #  Mfg                    Model                   Version         Status      Macro
@@ -1601,19 +1625,7 @@ regardless of their native protocol.
  34002  CODAN                  NGT                     20211228.0      Stable      RIG_MODEL_CODAN_NGT
  35001  GOMSPACE               GS100                   20211117.0      Beta        RIG_MODEL_GS100
 ```
-
-Models marked with "Untested" means that the backend author only wrote the
-code based on available documentation but did not have access to the actual
-radio.
-
-Models marked with "Alpha" means that work is in progress and more support is
-likely to be added to the backend.
-
-Models marked "Beta" are generally perfectly usable in most applications but
-the developer is looking for more testing before declaring it stable.
-
-Models marked as "Stable" are generally feature complete and will only receive
-minimal updates.
+</details>
 
 ## Model list rig matrix
 
