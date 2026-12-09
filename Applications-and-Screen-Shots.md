@@ -223,9 +223,9 @@ Version 2.0 Release Notes
 
 ![](https://hamlib.github.io/screen_shots/WSJT-X_main-ui-1.4.png)
 
-### WSPR
+### WSPR (discontinued)
 
-[WSPR](http://www.physics.princeton.edu/pulsar/K1JT/wspr.html), the "Weak Signal Propagation Reporter", implements a protocol designed for probing potential propagation paths with low-power transmissions. WSPR 2.0 introduces rig-control. Developed by Joe Taylor, K1JT.
+[WSPR](https://web.archive.org/web/20221213195329/https://physics.princeton.edu//pulsar/K1JT/wspr.html), the "Weak Signal Propagation Reporter", implements a protocol designed for probing potential propagation paths with low-power transmissions. WSPR 2.0 introduces rig-control. Developed by Joe Taylor, K1JT.
 
 ![](https://hamlib.github.io/screen_shots/Wspr_0.6.jpg)
 
