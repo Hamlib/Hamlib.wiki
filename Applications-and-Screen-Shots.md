@@ -3,7 +3,7 @@
 
 ### CatBkt2
 
-[CatBkt2](https://www.maniaradio.it/en/catbkt.html) is an advanced multi-rig CAT control application for Windows 10/11 (64-bit), built irectly on the Hamlib library. Developed by Mauro, IZ2BKT.
+[CatBkt2](https://www.maniaradio.it/en/catbkt.html) is an advanced multi-rig CAT control application for Windows 10/11 (64-bit), built directly on the Hamlib library. Developed by Mauro, IZ2BKT.
 
 ![](https://hamlib.github.io/screen_shots/CatBkt2_en.png)
 
